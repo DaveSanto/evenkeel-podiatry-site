@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Frank Santopietro, DPM | Brookline Podiatrist Since 1974 | EvenKeel</title>
+  <meta name="description" content="Dr. Frank J. Santopietro, D.P.M., has practiced podiatry in Brookline since 1974. Team podiatrist for the New England Patriots for 25 years and inventor of the patented EvenKeel Orthotic System." />
+  <link rel="canonical" href="https://evenkeelpodiatry.com/dr-santopietro.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="EvenKeel Podiatry" />
+  <meta property="og:title" content="Dr. Frank Santopietro, DPM | Brookline Podiatrist Since 1974 | EvenKeel" />
+  <meta property="og:description" content="Dr. Frank J. Santopietro, D.P.M., has practiced podiatry in Brookline since 1974. Team podiatrist for the New England Patriots for 25 years and inventor of the patented EvenKeel Orthotic System." />
+  <meta property="og:url" content="https://evenkeelpodiatry.com/dr-santopietro.html" />
+  <meta property="og:image" content="https://evenkeelpodiatry.com/images/dr-frank.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Josefin+Sans:wght@400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0d1f2d;
+      --navy-mid: #1a3347;
+      --teal: #2a7f7f;
+      --teal-light: #3a9e9e;
+      --teal-pale: #e8f5f5;
+      --sand: #f5f0e8;
+      --stone: #8a9ba8;
+      --text: #1a2a35;
+      --muted: #5a7080;
+      --white: #ffffff;
+      --border: #d8e4ea;
+      --red: #c00000;
+      --red-light: #d42020;
+      --red-pale: #fdf0f0;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--white); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+
+        /* NAV */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(13, 31, 45, 0.97); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 2rem; height: 68px; }
+    .nav-logo { font-family: 'DM Sans', sans-serif; font-size: 1.1rem; color: var(--white); text-decoration: none; letter-spacing: 0.01em; display: flex; align-items: baseline; gap: 0; }
+    .nav-logo-brand { font-family: 'Josefin Sans', sans-serif; font-weight: 400; font-size: 1.25rem; color: var(--white); letter-spacing: 0.04em; }
+    .nav-logo-suffix { font-family: 'DM Sans', sans-serif; font-weight: 300; font-size: 0.7rem; color: rgba(255,255,255,0.6); letter-spacing: 0.06em; margin-left: 0.4rem; text-transform: uppercase; align-self: center; }
+    .nav-links { display: flex; gap: 1.6rem; list-style: none; align-items: center; }
+    .nav-links a { color: rgba(255,255,255,0.72); text-decoration: none; font-size: 0.875rem; font-weight: 500; letter-spacing: 0.02em; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--white); }
+    .nav-cta { background: var(--teal); color: var(--white) !important; padding: 0.5rem 1.25rem; border-radius: 4px; font-weight: 600 !important; transition: background 0.2s !important; }
+    .nav-cta:hover { background: var(--teal-light) !important; }
+    .nav-dropdown { position: relative; }
+    .nav-dropdown > a { display: flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+    .nav-dropdown > a::after { content: ''; display: inline-block; border: 4px solid transparent; border-top-color: rgba(255,255,255,0.5); margin-top: 4px; transition: border-top-color 0.2s; }
+    .nav-dropdown:hover > a::after { border-top-color: var(--white); }
+    .dropdown-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: rgba(13,31,45,0.98); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 0.5rem 0; padding-top: 14px; min-width: 220px; z-index: 200; list-style: none; }
+    .dropdown-menu li a { display: block; color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.85rem; font-weight: 500; padding: 0.65rem 1.25rem; transition: color 0.15s, background 0.15s; white-space: nowrap; }
+    .dropdown-menu li a:hover { color: var(--white); background: rgba(255,255,255,0.05); }
+    .nav-dropdown:hover .dropdown-menu { display: block; }
+    .nav-hamburger { display: none; background: none; border: none; cursor: pointer; padding: 0.4rem; color: var(--white); flex-shrink: 0; }
+    .nav-hamburger svg { display: block; }
+    .nav-mobile { display: none; position: fixed; top: 68px; left: 0; right: 0; z-index: 99; background: rgba(13,31,45,0.98); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 1rem 1.5rem 1.5rem; }
+    .nav-mobile.open { display: block; }
+    .nav-mobile ul { list-style: none; display: flex; flex-direction: column; }
+    .nav-mobile li a { display: block; color: rgba(255,255,255,0.75); text-decoration: none; font-size: 1rem; font-weight: 500; padding: 0.9rem 0; border-bottom: 1px solid rgba(255,255,255,0.07); transition: color 0.2s; }
+    .nav-mobile li:last-child a { border-bottom: none; }
+    .nav-mobile li a:hover { color: var(--white); }
+    .nav-mobile .nav-cta { margin-top: 1rem; background: var(--teal); color: var(--white) !important; text-align: center; border-radius: 4px; padding: 0.9rem !important; font-weight: 600 !important; border-bottom: none !important; display: block; }
+    .mobile-accordion-toggle { display: flex; justify-content: space-between; align-items: center; width: 100%; background: none; border: none; cursor: pointer; color: rgba(255,255,255,0.75); font-size: 1rem; font-weight: 500; padding: 0.9rem 0; border-bottom: 1px solid rgba(255,255,255,0.07); transition: color 0.2s; text-align: left; }
+    .mobile-accordion-toggle:hover { color: var(--white); }
+    .mobile-accordion-toggle svg { width: 14px; height: 14px; stroke: currentColor; transition: transform 0.25s; flex-shrink: 0; }
+    .mobile-accordion-toggle.open svg { transform: rotate(180deg); }
+    .mobile-accordion-toggle.open { color: var(--white); border-bottom-color: transparent; }
+    .mobile-sub { display: none; flex-direction: column; border-bottom: 1px solid rgba(255,255,255,0.07); padding-bottom: 0.5rem; }
+    .mobile-sub.open { display: flex; }
+    .mobile-sub a { display: block; padding: 0.6rem 0 0.6rem 1rem; color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.9rem; font-weight: 400; border-bottom: none !important; transition: color 0.2s; }
+    .mobile-sub a:hover { color: var(--white); }
+
+    /* PAGE HEADER */
+    .page-header { background: var(--navy); padding: 9rem 2rem 5rem; position: relative; overflow: hidden; }
+    .page-header::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 60% 50%, rgba(42,127,127,0.15) 0%, transparent 65%); pointer-events: none; }
+    .page-header-grid-bg { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px); background-size: 60px 60px; pointer-events: none; }
+    .page-header-inner { max-width: 1200px; margin: 0 auto; position: relative; z-index: 2; }
+    .page-eyebrow { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--teal-light); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 1rem; }
+    .page-eyebrow::before { content: ''; display: block; width: 28px; height: 1px; background: var(--teal-light); }
+    .page-header h1 { font-family: 'DM Serif Display', serif; font-size: clamp(2rem, 3.5vw, 3rem); color: var(--white); line-height: 1.15; margin-bottom: 1rem; }
+    .page-header-sub { color: rgba(255,255,255,0.55); font-size: 1rem; font-weight: 300; max-width: 620px; line-height: 1.7; }
+    .breadcrumb { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; font-size: 0.78rem; color: rgba(255,255,255,0.35); }
+    .breadcrumb a { color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.2s; }
+    .breadcrumb a:hover { color: rgba(255,255,255,0.7); }
+    .breadcrumb-sep { color: rgba(255,255,255,0.2); }
+
+    /* CONTENT */
+    .content-section { padding: 5rem 2rem; background: var(--white); }
+    .content-inner { max-width: 1200px; margin: 0 auto; }
+    .section-eyebrow { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.75rem; }
+    .section-title { font-family: 'DM Serif Display', serif; font-size: clamp(1.7rem, 2.5vw, 2.2rem); color: var(--navy); line-height: 1.2; margin-bottom: 1.25rem; }
+    .section-lead { font-size: 1rem; color: var(--muted); line-height: 1.8; font-weight: 300; max-width: 720px; }
+
+    /* OVERVIEW GRID */
+    .overview-grid { display: grid; grid-template-columns: 300px 1fr; gap: 4rem; align-items: start; }
+    .overview-sidebar { position: sticky; top: 90px; }
+    .quick-facts { background: var(--navy); border-radius: 12px; padding: 2rem; }
+    .quick-facts-title { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 1.25rem; }
+    .fact-item { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
+    .fact-item:last-child { border-bottom: none; }
+    .fact-icon { width: 32px; height: 32px; background: rgba(42,127,127,0.2); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .fact-icon svg { width: 14px; height: 14px; stroke: var(--teal-light); }
+    .fact-label { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 0.15rem; }
+    .fact-value { font-size: 0.82rem; color: rgba(255,255,255,0.75); line-height: 1.4; }
+    .overview-prose h2 { font-family: 'DM Serif Display', serif; font-size: clamp(1.5rem, 2vw, 2rem); color: var(--navy); margin-bottom: 1rem; }
+    .overview-prose p { font-size: 0.95rem; color: var(--muted); line-height: 1.85; font-weight: 300; margin-bottom: 1.25rem; }
+    .overview-prose p:last-child { margin-bottom: 0; }
+    .inline-highlight { background: var(--teal-pale); border-left: 3px solid var(--teal); padding: 1rem 1.25rem; border-radius: 0 6px 6px 0; margin: 1.5rem 0; font-size: 0.9rem; color: var(--text); line-height: 1.7; }
+
+    /* SYMPTOMS */
+    .alt-section { padding: 4rem 2rem; background: var(--sand); }
+    .symptoms-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
+    .symptom-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+    .symptom-icon { width: 44px; height: 44px; background: var(--teal-pale); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+    .symptom-icon svg { width: 20px; height: 20px; stroke: var(--teal); }
+    .symptom-title { font-weight: 600; font-size: 0.95rem; color: var(--navy); margin-bottom: 0.4rem; }
+    .symptom-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.65; }
+
+    /* CAUSES */
+    .causes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 2.5rem; align-items: start; }
+    .causes-list { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+    .causes-list li { display: flex; gap: 0.75rem; align-items: flex-start; font-size: 0.9rem; color: var(--text); line-height: 1.6; }
+    .causes-list li::before { content: ''; display: block; width: 6px; height: 6px; background: var(--teal); border-radius: 50%; margin-top: 0.55rem; flex-shrink: 0; }
+    .risk-card { background: var(--red-pale); border: 1px solid rgba(192,0,0,0.12); border-radius: 10px; padding: 1.75rem; }
+    .risk-card-title { font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--red); margin-bottom: 1rem; font-size: 0.75rem; }
+    .risk-card ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .risk-card ul li { font-size: 0.875rem; color: var(--text); line-height: 1.55; display: flex; gap: 0.5rem; align-items: flex-start; }
+    .risk-card ul li::before { content: '▸'; color: var(--red); flex-shrink: 0; }
+
+    /* TREATMENT STEPS */
+    .treatment-section { padding: 5rem 2rem; background: var(--white); }
+    .steps { display: flex; flex-direction: column; gap: 0; margin-top: 2.5rem; position: relative; }
+    .step { display: grid; grid-template-columns: 60px 1fr; gap: 1.5rem; align-items: start; padding-bottom: 2.5rem; position: relative; }
+    .step::before { content: ''; position: absolute; left: 29px; top: 60px; bottom: 0; width: 2px; background: var(--border); }
+    .step:last-child::before { display: none; }
+    .step-num { width: 60px; height: 60px; background: var(--navy); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', serif; font-size: 1.3rem; color: var(--white); flex-shrink: 0; position: relative; z-index: 1; }
+    .step-content { padding-top: 0.75rem; }
+    .step-title { font-weight: 600; font-size: 1rem; color: var(--navy); margin-bottom: 0.4rem; }
+    .step-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
+
+    /* CITATIONS */
+    .citations-section { padding: 4rem 2rem; background: var(--sand); border-top: 1px solid var(--border); }
+    .citation-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+    .citation { border-left: 3px solid var(--teal); padding: 0.75rem 1.25rem; background: var(--white); border-radius: 0 6px 6px 0; font-size: 0.82rem; color: var(--muted); line-height: 1.65; }
+    .citation strong { color: var(--text); font-weight: 600; }
+    .citation em { font-style: italic; color: var(--stone); }
+
+    /* CTA BAND */
+    .cta-band { background: var(--navy); padding: 4rem 2rem; text-align: center; }
+    .cta-band h2 { font-family: 'DM Serif Display', serif; font-size: clamp(1.6rem, 2.5vw, 2.2rem); color: var(--white); margin-bottom: 0.75rem; }
+    .cta-band p { color: rgba(255,255,255,0.55); font-size: 0.95rem; margin-bottom: 2rem; font-weight: 300; }
+    .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: var(--teal); color: var(--white); padding: 0.9rem 2rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: background 0.2s; }
+    .btn-primary:hover { background: var(--teal-light); }
+    .btn-secondary { background: transparent; color: var(--white); padding: 0.9rem 2rem; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.95rem; border: 1px solid rgba(255,255,255,0.25); transition: border-color 0.2s; }
+    .btn-secondary:hover { border-color: rgba(255,255,255,0.6); }
+
+    /* FOOTER */
+    footer { background: var(--navy); padding: 3rem 2rem 2rem; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+    .footer-brand-name { font-family: 'Josefin Sans', sans-serif; font-weight: 400; font-size: 1.2rem; color: var(--white); margin-bottom: 0.75rem; letter-spacing: 0.04em; }
+    .footer-brand-name .suffix { font-family: 'DM Sans', sans-serif; font-weight: 300; font-size: 0.65rem; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; text-transform: uppercase; margin-left: 0.4rem; vertical-align: middle; }
+    .footer-desc { font-size: 0.8rem; color: rgba(255,255,255,0.4); line-height: 1.7; max-width: 240px; }
+    .footer-col-title { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 1rem; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+    .footer-links a { color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.82rem; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--white); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .overview-grid { grid-template-columns: 1fr; }
+      .overview-sidebar { position: static; }
+      .symptoms-grid { grid-template-columns: 1fr 1fr; }
+      .causes-grid { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    }
+    @media (max-width: 700px) {
+      .nav-links { display: none; }
+      .nav-hamburger { display: block; }
+      .symptoms-grid { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+      .footer-bottom { flex-direction: column; gap: 0.4rem; text-align: center; }
+      .page-header { padding: 8rem 1.25rem 3.5rem; }
+      .content-section, .alt-section, .treatment-section { padding: 3rem 1.25rem; }
+      .cta-band { padding: 3rem 1.25rem; }
+    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    .page-header-inner > * { animation: fadeUp 0.65s ease both; }
+    .page-eyebrow { animation-delay: 0.1s; }
+    .page-header h1 { animation-delay: 0.2s; }
+    .page-header-sub { animation-delay: 0.3s; }
+    sup.cite-ref a {
+      color: var(--teal);
+      text-decoration: none;
+      font-size: 0.75em;
+      font-weight: 600;
+    }
+    sup.cite-ref a:hover { text-decoration: underline; }
+  
+
+    /* ── SHARED CHROME: nav dropdown, footer, FAQ, next steps ── */
+    .nav-links { gap: 1.4rem; }
+    .nav-links a { white-space: nowrap; }
+    .nav-links a[aria-current="page"] { color: var(--white); }
+    .nav-dropdown { position: relative; }
+    .nav-dropdown > a { display: flex; align-items: center; gap: 0.35rem; }
+    .nav-dropdown > a::after { content: ''; display: inline-block; border: 4px solid transparent; border-top-color: rgba(255,255,255,0.5); margin-top: 4px; transition: border-top-color 0.2s; }
+    .nav-dropdown:hover > a::after, .nav-dropdown:focus-within > a::after { border-top-color: var(--white); }
+    .dropdown-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: rgba(13,31,45,0.98); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 14px 0 0.5rem; min-width: 240px; z-index: 200; list-style: none; }
+    .dropdown-menu li a { display: block; color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.85rem; font-weight: 500; padding: 0.65rem 1.25rem; transition: color 0.15s, background 0.15s; white-space: nowrap; }
+    .dropdown-menu li a:hover { color: var(--white); background: rgba(255,255,255,0.05); }
+    .dropdown-menu li.dropdown-divider { border-top: 1px solid rgba(255,255,255,0.08); margin-top: 0.35rem; padding-top: 0.35rem; }
+    .dropdown-menu li.dropdown-divider a { color: var(--teal-light); }
+    .nav-dropdown:hover .dropdown-menu, .nav-dropdown:focus-within .dropdown-menu { display: block; }
+    .nav-mobile { max-height: calc(100vh - 68px); overflow-y: auto; }
+    @media (max-width: 1000px) { .nav-links { display: none; } .nav-hamburger { display: block; } }
+    .footer-desc a { color: rgba(255,255,255,0.55); text-decoration: none; }
+    .footer-desc a:hover { color: var(--white); }
+
+    .faq-section { padding: 5rem 2rem; background: var(--white); }
+    .faq-list { max-width: 820px; margin-top: 2rem; border-top: 1px solid var(--border); }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1.25rem 2.5rem 1.25rem 0; font-weight: 600; font-size: 1rem; color: var(--navy); position: relative; line-height: 1.45; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; position: absolute; right: 0.25rem; top: 50%; transform: translateY(-50%); font-size: 1.4rem; font-weight: 300; color: var(--teal); }
+    .faq-item[open] summary::after { content: '\2212'; }
+    .faq-item summary:hover { color: var(--teal); }
+    .faq-answer { padding: 0 0 1.4rem; font-size: 0.93rem; color: var(--muted); line-height: 1.8; max-width: 760px; }
+    .faq-answer a { color: var(--teal); }
+
+    .next-steps { padding: 4.5rem 2rem; background: var(--teal-pale); }
+    .next-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 1.25rem; margin-top: 2rem; }
+    .next-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.75rem; display: flex; flex-direction: column; gap: 0.6rem; text-decoration: none; transition: box-shadow 0.2s, transform 0.2s; }
+    .next-card:hover { box-shadow: 0 6px 24px rgba(13,31,45,0.08); transform: translateY(-2px); }
+    .next-card.featured { background: var(--navy); border-color: var(--navy); }
+    .next-card-tag { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+    .next-card.featured .next-card-tag { color: var(--teal-light); }
+    .next-card-title { font-family: 'DM Serif Display', serif; font-size: 1.25rem; color: var(--navy); line-height: 1.25; }
+    .next-card.featured .next-card-title { color: var(--white); }
+    .next-card p { font-size: 0.875rem; color: var(--muted); line-height: 1.65; }
+    .next-card.featured p { color: rgba(255,255,255,0.65); }
+    .next-card-link { margin-top: auto; padding-top: 0.5rem; font-size: 0.82rem; font-weight: 600; color: var(--teal); }
+    .next-card.featured .next-card-link { color: var(--teal-light); }
+    .related-row { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-top: 1.75rem; font-size: 0.85rem; color: var(--muted); }
+    .related-chip { background: var(--white); border: 1px solid var(--border); border-radius: 20px; padding: 0.4rem 0.9rem; color: var(--navy); text-decoration: none; font-weight: 500; font-size: 0.82rem; transition: border-color 0.2s; }
+    .related-chip:hover { border-color: var(--teal); }
+    @media (max-width: 900px) { .next-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 700px) { .faq-section, .next-steps { padding: 3rem 1.25rem; } }
+
+    /* ── NEW PAGE COMPONENTS ── */
+    .page-header-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+    .compare-wrap { overflow-x: auto; margin-top: 2rem; border-radius: 10px; border: 1px solid var(--border); }
+    .compare-table { width: 100%; min-width: 560px; border-collapse: collapse; background: var(--white); font-size: 0.9rem; }
+    .compare-table th, .compare-table td { padding: 1rem 1.25rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; line-height: 1.6; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table thead th { background: var(--navy); color: var(--white); font-weight: 600; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    .compare-table thead th.ek { background: var(--teal); }
+    .compare-table td { color: var(--muted); }
+    .compare-table td:first-child { font-weight: 600; color: var(--navy); width: 22%; }
+    .compare-table td.ek { color: var(--text); background: var(--teal-pale); }
+    .device-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 2rem; }
+    .device-card { background: var(--navy); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; margin: 0; }
+    .device-card img { width: 100%; height: 180px; object-fit: contain; padding: 1.25rem; }
+    .device-card figcaption { padding: 0.8rem 1rem; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.65); border-top: 1px solid rgba(255,255,255,0.08); }
+    .cond-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+    .cond-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; text-decoration: none; display: flex; flex-direction: column; gap: 0.45rem; transition: border-color 0.2s, box-shadow 0.2s; }
+    a.cond-card:hover { border-color: var(--teal); box-shadow: 0 4px 18px rgba(13,31,45,0.06); }
+    .cond-card-title { font-family: 'DM Serif Display', serif; font-size: 1.15rem; color: var(--navy); line-height: 1.25; }
+    .cond-card p { font-size: 0.86rem; color: var(--muted); line-height: 1.6; }
+    .cond-card-link { margin-top: auto; padding-top: 0.4rem; font-size: 0.8rem; font-weight: 600; color: var(--teal); }
+    .check-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 2rem; margin-top: 1.5rem; }
+    .check-list li { display: flex; gap: 0.75rem; align-items: flex-start; font-size: 0.92rem; color: var(--text); line-height: 1.55; }
+    .check-list li::before { content: '\2713'; color: var(--teal); font-weight: 700; flex-shrink: 0; }
+    .review-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 2rem; }
+    .review-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.75rem; display: flex; flex-direction: column; margin: 0; }
+    .review-stars { color: #f4b400; letter-spacing: 0.05em; margin-bottom: 0.6rem; }
+    .review-text { font-style: italic; font-size: 0.92rem; line-height: 1.75; color: var(--text); margin-bottom: 1rem; }
+    .review-meta { margin-top: auto; display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--navy); }
+    .review-meta a { color: var(--teal); text-transform: none; letter-spacing: 0; text-decoration: none; }
+    .pay-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
+    .pay-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+    .pay-card-title { font-weight: 600; color: var(--navy); margin-bottom: 0.4rem; }
+    .pay-card p { font-size: 0.875rem; color: var(--muted); line-height: 1.65; }
+    .pay-card a { color: var(--teal); }
+    .bio-grid { display: grid; grid-template-columns: 380px 1fr; gap: 4rem; align-items: start; }
+    .bio-photo { border-radius: 12px; overflow: hidden; background: var(--sand); position: sticky; top: 90px; margin: 0; }
+    .bio-photo img { width: 100%; display: block; aspect-ratio: 7 / 6; object-fit: cover; }
+    .bio-photo figcaption { padding: 1rem 1.25rem; background: var(--navy); color: rgba(255,255,255,0.8); font-size: 0.8rem; line-height: 1.5; }
+    .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 2rem 0; }
+    .stat { border-top: 2px solid var(--teal); padding-top: 0.75rem; }
+    .stat-num { font-family: 'DM Serif Display', serif; font-size: 2rem; color: var(--navy); line-height: 1.1; }
+    .stat-label { font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-top: 0.25rem; }
+    .timeline { list-style: none; margin-top: 2rem; border-left: 2px solid var(--border); padding-left: 2rem; margin-left: 6px; display: flex; flex-direction: column; gap: 1.75rem; }
+    .timeline li { position: relative; }
+    .timeline li::before { content: ''; position: absolute; left: calc(-2rem - 8px); top: 0.4rem; width: 12px; height: 12px; border-radius: 50%; background: var(--teal); border: 2px solid var(--white); box-shadow: 0 0 0 2px var(--teal); }
+    .timeline-year { font-family: 'DM Serif Display', serif; font-size: 1.15rem; color: var(--red); }
+    .timeline-title { font-weight: 600; color: var(--navy); margin: 0.15rem 0 0.3rem; }
+    .timeline p { font-size: 0.9rem; color: var(--muted); line-height: 1.7; max-width: 680px; }
+    .timeline a { color: var(--teal); }
+    .role-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2.5rem; margin-top: 2rem; }
+    .role-list li { padding-left: 1.1rem; position: relative; font-size: 0.95rem; line-height: 1.55; color: var(--text); font-weight: 500; }
+    .role-list li::before { content: ''; position: absolute; left: 0; top: 0.6rem; width: 6px; height: 6px; border-radius: 50%; background: var(--teal); }
+    .role-list li span { display: block; font-size: 0.84rem; color: var(--muted); font-weight: 400; }
+    .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
+    .team-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+    .team-name { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--navy); }
+    .team-role { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); margin: 0.25rem 0 0.75rem; }
+    .team-card p { font-size: 0.875rem; color: var(--muted); line-height: 1.65; }
+    .loc-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; align-items: start; }
+    .map-frame { width: 100%; height: 440px; border: 1px solid var(--border); border-radius: 12px; display: block; background: var(--sand); }
+    .map-links { display: flex; gap: 1.25rem; flex-wrap: wrap; margin-top: 0.9rem; }
+    .map-links a { color: var(--teal); font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+    .info-list { display: flex; flex-direction: column; gap: 1.4rem; }
+    .info-row { display: flex; gap: 1rem; align-items: flex-start; }
+    .info-icon { width: 40px; height: 40px; background: var(--teal-pale); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .info-icon svg { width: 18px; height: 18px; stroke: var(--teal); }
+    .info-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--stone); margin-bottom: 0.2rem; }
+    .info-value { font-size: 0.93rem; color: var(--text); line-height: 1.6; }
+    .info-value a { color: var(--teal); text-decoration: none; }
+    .info-note { font-size: 0.82rem; color: var(--muted); font-style: italic; }
+    .transit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
+    .transit-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.6rem; }
+    .transit-card h3 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--navy); margin: 0.75rem 0 0.5rem; }
+    .transit-card p, .transit-card li { font-size: 0.88rem; color: var(--muted); line-height: 1.7; }
+    .transit-card ol, .transit-card ul { padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.35rem; }
+    .transit-card strong { color: var(--text); }
+    .transit-card a { color: var(--teal); }
+    .transit-badge { display: inline-flex; align-items: center; gap: 0.45rem; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: #fff; background: #00843D; border-radius: 4px; padding: 0.3rem 0.65rem; }
+    .transit-badge.car { background: var(--navy-mid); }
+    .transit-badge.bus { background: #ffc72c; color: var(--navy); }
+    .warn-box { margin-top: 1.5rem; background: var(--red-pale); border: 1px solid rgba(192,0,0,0.15); border-left: 4px solid var(--red); border-radius: 0 8px 8px 0; padding: 1rem 1.25rem; font-size: 0.9rem; color: var(--text); line-height: 1.6; }
+    .warn-box strong { color: var(--red); }
+    .photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 2rem; }
+    .photo-pair figure { margin: 0; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--white); }
+    .photo-pair img { width: 100%; height: 280px; object-fit: cover; display: block; }
+    .photo-pair figcaption { padding: 0.75rem 1rem; font-size: 0.8rem; color: var(--muted); }
+    .area-list { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+    .area-list span { background: var(--white); border: 1px solid var(--border); border-radius: 20px; padding: 0.4rem 0.95rem; font-size: 0.85rem; color: var(--navy); }
+    .svc-icon { width: 44px; height: 44px; background: var(--teal-pale); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 0.4rem; }
+    .svc-icon svg { width: 22px; height: 22px; stroke: var(--teal); }
+    .muted-link { color: var(--teal); }
+    @media (max-width: 900px) {
+      .device-grid { grid-template-columns: repeat(2, 1fr); }
+      .review-grid, .pay-grid, .team-grid, .transit-grid, .loc-grid, .bio-grid, .role-list, .check-list, .photo-pair { grid-template-columns: 1fr; }
+      .bio-photo { position: static; max-width: 440px; }
+      .stat-row { grid-template-columns: repeat(2, 1fr); }
+      .map-frame { height: 320px; }
+    }
+    @media (max-width: 700px) {
+      .content-section, .alt-section, .treatment-section { padding: 3rem 1.25rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://evenkeelpodiatry.com/dr-santopietro.html",
+      "url": "https://evenkeelpodiatry.com/dr-santopietro.html",
+      "name": "Dr. Frank Santopietro, DPM | Brookline Podiatrist Since 1974 | EvenKeel",
+      "description": "Dr. Frank J. Santopietro, D.P.M., has practiced podiatry in Brookline since 1974. Team podiatrist for the New England Patriots for 25 years and inventor of the patented EvenKeel Orthotic System.",
+      "mainEntity": {
+        "@id": "https://evenkeelpodiatry.com/dr-santopietro.html#frank"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://evenkeelpodiatry.com/dr-santopietro.html#frank",
+      "name": "Frank J. Santopietro",
+      "honorificSuffix": "DPM",
+      "jobTitle": "Podiatrist",
+      "image": "https://evenkeelpodiatry.com/images/dr-frank.jpg",
+      "url": "https://evenkeelpodiatry.com/dr-santopietro.html",
+      "worksFor": {
+        "@id": "https://evenkeelpodiatry.com/#practice"
+      },
+      "knowsAbout": [
+        "Podiatry",
+        "Sports medicine",
+        "Biomechanics",
+        "Gait analysis",
+        "Custom foot orthotics",
+        "Pediatric podiatry"
+      ],
+      "affiliation": [
+        {
+          "@type": "SportsTeam",
+          "name": "New England Patriots"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://evenkeelpodiatry.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dr. Santopietro",
+          "item": "https://evenkeelpodiatry.com/dr-santopietro.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="mainNav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="EvenKeel Podiatry home">
+        <span class="nav-logo-brand">evenkeel</span>
+        <span class="nav-logo-suffix">Podiatry</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="custom-orthotics.html">Custom Orthotics</a></li>
+        <li class="nav-dropdown">
+          <a href="services.html">What We Treat</a>
+          <ul class="dropdown-menu">
+            <li><a href="conditions/heel-pain.html">Heel Pain &amp; Plantar Fasciitis</a></li>
+            <li><a href="conditions/sports-injuries-achilles.html">Sports Injuries &amp; Achilles</a></li>
+            <li><a href="conditions/bunions-hammertoes.html">Bunions &amp; Hammertoes</a></li>
+            <li><a href="conditions/flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a></li>
+            <li><a href="conditions/diabetic-foot-care.html">Diabetic Foot Care</a></li>
+            <li><a href="conditions/pediatric-foot-conditions.html">Pediatric Foot Conditions</a></li>
+            <li><a href="conditions/skin-nail-conditions.html">Skin &amp; Nail Conditions</a></li>
+            <li class="dropdown-divider"><a href="services.html">All Services &amp; Conditions →</a></li>
+          </ul>
+        </li>
+        <li><a href="dr-santopietro.html" aria-current="page">Dr. Santopietro</a></li>
+        <li><a href="location.html">Location</a></li>
+        <li><a href="footwear.html">Footwear Guide</a></li>
+        <li><a href="appointments.html" class="nav-cta">Book Appointment</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <svg id="iconOpen" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="iconClose" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" class="mobile-link">Home</a></li>
+      <li><a href="custom-orthotics.html" class="mobile-link">Custom Orthotics</a></li>
+      <li>
+        <button class="mobile-accordion-toggle" id="conditionsToggle" aria-expanded="false">
+          What We Treat
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-sub" id="conditionsSub">
+          <a href="conditions/heel-pain.html" class="mobile-link">Heel Pain &amp; Plantar Fasciitis</a>
+          <a href="conditions/sports-injuries-achilles.html" class="mobile-link">Sports Injuries &amp; Achilles</a>
+          <a href="conditions/bunions-hammertoes.html" class="mobile-link">Bunions &amp; Hammertoes</a>
+          <a href="conditions/flat-feet-arch-pain.html" class="mobile-link">Flat Feet &amp; Arch Pain</a>
+          <a href="conditions/diabetic-foot-care.html" class="mobile-link">Diabetic Foot Care</a>
+          <a href="conditions/pediatric-foot-conditions.html" class="mobile-link">Pediatric Foot Conditions</a>
+          <a href="conditions/skin-nail-conditions.html" class="mobile-link">Skin &amp; Nail Conditions</a>
+          <a href="services.html" class="mobile-link">All Services &amp; Conditions</a>
+        </div>
+      </li>
+      <li><a href="dr-santopietro.html" class="mobile-link">Dr. Santopietro</a></li>
+      <li><a href="location.html" class="mobile-link">Location &amp; Directions</a></li>
+      <li><a href="index.html#testimonials" class="mobile-link">Patient Reviews</a></li>
+      <li><a href="footwear.html" class="mobile-link">Footwear Guide</a></li>
+      <li><a href="appointments.html" class="nav-cta mobile-link">Book Appointment</a></li>
+    </ul>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="page-header-grid-bg"></div>
+    <div class="page-header-inner">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Dr. Santopietro</span>
+      </div>
+      <div class="page-eyebrow">About the Doctor · Brookline Podiatrist Since 1974</div>
+      <h1>Dr. Frank J. Santopietro, D.P.M.</h1>
+      <p class="page-header-sub">Brookline podiatrist for more than 50 years, team podiatrist for the New England Patriots for 25 of them, and inventor of the patented EvenKeel Orthotic System.</p>
+      <div class="page-header-actions">
+        <a href="appointments.html" class="btn-primary">Book with Dr. Santopietro</a>
+        <a href="tel:6177340003" class="btn-secondary">Call 617.734.0003</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- BIO -->
+  <section class="content-section">
+    <div class="content-inner">
+      <div class="bio-grid">
+        <figure class="bio-photo">
+          <img src="images/dr-frank.jpg" alt="Dr. Frank J. Santopietro, D.P.M., podiatrist in Brookline, MA" />
+          <figcaption>Dr. Frank J. Santopietro, D.P.M.<br>In practice in Brookline since 1974</figcaption>
+        </figure>
+        <div class="overview-prose">
+          <h2>Fifty Years of Asking "Why?"</h2>
+          <p>Dr. Frank Santopietro has spent more than five decades asking the same question of every patient: why is this person in pain, and what is actually causing it? That habit of looking past the symptom to the mechanical fault underneath is the foundation of everything at EvenKeel Podiatry.</p>
+          <p>He opened his podiatry practice in Brookline in 1974 and built it around sports medicine, biomechanics, and custom orthotic therapy. His philosophy is rooted in conservative care: understand the whole patient, exhaust non-surgical options first, and build solutions that last. When surgery is the right answer, he says so and refers patients to trusted Boston-area surgeons.</p>
+          <div class="stat-row">
+            <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Years in practice</div></div>
+            <div class="stat"><div class="stat-num">25</div><div class="stat-label">Years with the Patriots</div></div>
+            <div class="stat"><div class="stat-num">10,000+</div><div class="stat-label">Patients served</div></div>
+            <div class="stat"><div class="stat-num">1</div><div class="stat-label"><a href="https://patents.google.com/patent/US8667715B2/en" target="_blank" rel="noopener" style="color:inherit;">Patented orthotic system</a></div></div>
+          </div>
+          <p>From 1982 to 2007 he served as team podiatrist for the New England Patriots, caring for athletes at the highest level of physical demand. He has also consulted for the Tennessee Titans and the St. Louis (now Los Angeles) Rams, and has cared for collegiate athletes at Providence College, Boston College, and Boston University.</p>
+          <p>Decades of watching how feet move, and how that movement shows up as pain in the heel, knee, hip, or back, led to the <a href="custom-orthotics.html" class="muted-link">EvenKeel Orthotic System</a>. It was developed with his son David and is protected by <a href="https://patents.google.com/patent/US8667715B2/en" target="_blank" rel="noopener" class="muted-link">U.S. Patent 8,667,715</a>.</p>
+          <div class="inline-highlight">
+            "What a sigh of relief when he told me that he always uses conservative methods before resorting to surgery. I left feeling heard and cared for."
+            <div style="margin-top:0.5rem; font-size:0.8rem; color:var(--muted);">— Peter, patient</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPOINTMENTS -->
+  <section class="alt-section">
+    <div class="content-inner">
+      <div class="section-eyebrow">Experience</div>
+      <h2 class="section-title">Professional Appointments &amp; Affiliations</h2>
+      <ul class="role-list">
+        <li>Team Podiatrist, New England Patriots<span>1982–2007</span></li>
+        <li>Consultant, Tennessee Titans and St. Louis (now Los Angeles) Rams<span>National Football League</span></li>
+        <li>Former Chief of Podiatry, Division of Sports Medicine<span>Children's Hospital</span></li>
+        <li>Former Clinical Assistant Professor of Family Medicine<span>Brown University</span></li>
+        <li>Podiatric Consultant, Boston Ballet<span>Professional dance</span></li>
+        <li>Podiatric Consultant to collegiate athletic departments<span>Boston College, Boston University, Brown University, Providence College, and Emmanuel College</span></li>
+        <li>Inventor, EvenKeel Orthotic System<span><a href="https://patents.google.com/patent/US8667715B2/en" target="_blank" rel="noopener" class="muted-link">U.S. Patent 8,667,715</a></span></li>
+        <li>Designer of athletic shoe technology<span>Footwear design and development</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="content-section">
+    <div class="content-inner">
+      <div class="section-eyebrow">Milestones</div>
+      <h2 class="section-title">A Career in Brookline</h2>
+      <ul class="timeline">
+        <li><div class="timeline-year">1974</div><div class="timeline-title">Opens his podiatry practice in Brookline</div><p>Establishes a practice centered on sports medicine, biomechanics, and conservative care.</p></li>
+        <li><div class="timeline-year">1982</div><div class="timeline-title">Becomes team podiatrist for the New England Patriots</div><p>Begins a 25-year tenure caring for professional football players, through 2007.</p></li>
+        <li><div class="timeline-year">1988</div><div class="timeline-title">Publishes on injuries in the young athlete</div><p>"Foot and foot-related injuries in the young athlete," <em>Clinics in Sports Medicine</em> 7(3). <a href="documents/Injuries-In-the-Young-Athlete_Frank-J.-Santopietro-DPM.pdf" target="_blank" rel="noopener">Read his paper for parents and coaches (PDF) →</a></p></li>
+        <li><div class="timeline-year">2004</div><div class="timeline-title">David Santopietro joins the practice</div><p>Frank's son begins building the technology behind EvenKeel, co-inventing the patented orthotic system and designing its manufacturing process.</p></li>
+        <li><div class="timeline-year">2014</div><div class="timeline-title">Launches the EvenKeel Advanced Custom Orthotics System</div><p>Brings the patented, photo- and gait-based orthotic process to patients in Brookline.</p></li>
+        <li><div class="timeline-year">Today</div><div class="timeline-title">Still seeing patients, and teaching</div><p>Dr. Santopietro sees patients Tuesday through Thursday and teaches a free <a href="biomechanics-course.html">biomechanics course for clinicians</a> in Brookline.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="alt-section">
+    <div class="content-inner">
+      <div class="section-eyebrow">A Family Practice</div>
+      <h2 class="section-title">The Team Behind the Care</h2>
+      <p class="section-lead">EvenKeel is a family practice in every sense. The same people have been looking after patients for decades, and patients notice.</p>
+      <div class="team-grid">
+        <div class="team-card"><div class="team-name">Mary Lou Santopietro</div><div class="team-role">Office Manager</div><p>Frank's wife has managed the office since the mid-1990s. Patients often say she makes them feel like they've just come home.</p></div>
+        <div class="team-card"><div class="team-name">Nadine Eisenhauer</div><div class="team-role">Orthotic Adjustments &amp; Patient Care</div><p>Part of the team since 2005, Nadine is known for adjusting patients' orthotics with precision and a friendly manner.</p></div>
+        <div class="team-card"><div class="team-name">David Santopietro</div><div class="team-role">Technology &amp; Manufacturing</div><p>Joined in 2004. Co-inventor of the patented EvenKeel Orthotic System and designer of the process that delivers it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="content-section">
+    <div class="content-inner">
+      <div class="section-eyebrow">In Patients' Words</div>
+      <h2 class="section-title">Decades-Long Patient Relationships</h2>
+      <div class="review-grid">
+        <figure class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">"I have been going to see Dr. Santopietro for over 30 years. He really confronted head-on the mechanical issues underlying my problems. If you want a sensible, competent, caring podiatrist, this is the guy."</blockquote>
+          <figcaption class="review-meta"><span>Jason B. <span style="font-weight:400;color:var(--muted);">· 30-year patient</span></span><a href="https://www.yelp.com/biz/frank-j-santopietro-dpm-brookline?hrid=MRfQAJnj46-adMJTMzlytw" target="_blank" rel="noopener">Yelp →</a></figcaption>
+        </figure>
+        <figure class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">"I literally would not be walking without pain if it weren't for his amazing orthotics and careful attention to adjustments. I've seen him for 10 years after a rock climbing accident that left me largely unable to walk for almost 3 years."</blockquote>
+          <figcaption class="review-meta"><span>Tara C. <span style="font-weight:400;color:var(--muted);">· 10-year patient</span></span><a href="https://yelp.com/biz/frank-j-santopietro-dpm-brookline?hrid=KHDsJ9cpc47cTJMqHq22MA" target="_blank" rel="noopener">Yelp →</a></figcaption>
+        </figure>
+        <figure class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">"Dr. Santopietro's skills honestly changed my youngest son's life. His expertise made many physical things possible for Kyle that would not have been otherwise — opportunities that brought him happiness and real confidence."</blockquote>
+          <figcaption class="review-meta"><span>Amy D.</span></figcaption>
+        </figure>
+        <figure class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="review-text">"Over the years, Dr. Santopietro's treatment has spared me from pain pills, cortisone injections, and even surgery. I had a partially torn Achilles — he managed it brilliantly. I've been running better ever since."</blockquote>
+          <figcaption class="review-meta"><span>Jose G.</span></figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:1.5rem; font-size:0.88rem;"><a href="https://www.google.com/search?q=frank+santopietro#lrd=0x89e379ec98b559b3:0x4bcfdee50c24eb68,1,,,," target="_blank" rel="noopener" class="muted-link">Google reviews →</a> &nbsp;·&nbsp; <a href="https://www.yelp.com/biz/frank-j-santopietro-dpm-brookline" target="_blank" rel="noopener" class="muted-link">Yelp reviews →</a></p>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <h2>See Dr. Santopietro in Brookline</h2>
+    <p>Appointments Tuesday through Thursday at 1180 Beacon Street, Suite 4D.</p>
+    <div class="cta-buttons">
+      <a href="appointments.html" class="btn-primary">Book an Appointment</a>
+      <a href="tel:6177340003" class="btn-secondary">Call 617.734.0003</a>
+    </div>
+    <p style="margin:1.5rem 0 0; font-size:0.85rem;"><a href="location.html" style="color:var(--teal-light);">Directions, parking &amp; T →</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand-name">evenkeel<span class="suffix">Podiatry</span></div>
+        <p class="footer-desc">Boston podiatrist Dr. Frank J. Santopietro, D.P.M. — custom orthotics and sports medicine serving Greater Boston since 1974.</p>
+        <p class="footer-desc" style="margin-top:1rem;"><a href="location.html">1180 Beacon St, Suite 4D<br>Brookline, MA 02446</a><br><a href="tel:6177340003">617.734.0003</a> · Fax 617.734.0683</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="custom-orthotics.html">Custom Orthotics</a></li>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="conditions/sports-injuries-achilles.html">Sports Medicine</a></li>
+          <li><a href="conditions/diabetic-foot-care.html">Diabetic Foot Care</a></li>
+          <li><a href="conditions/pediatric-foot-conditions.html">Pediatric Podiatry</a></li>
+          <li><a href="footwear.html">Footwear Guide</a></li>
+          <li><a href="biomechanics-course.html">For Practitioners</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Conditions</div>
+        <ul class="footer-links">
+          <li><a href="conditions/heel-pain.html">Heel Pain &amp; Plantar Fasciitis</a></li>
+          <li><a href="conditions/sports-injuries-achilles.html">Sports Injuries &amp; Achilles</a></li>
+          <li><a href="conditions/bunions-hammertoes.html">Bunions &amp; Hammertoes</a></li>
+          <li><a href="conditions/flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a></li>
+          <li><a href="conditions/diabetic-foot-care.html">Diabetic Foot Care</a></li>
+          <li><a href="conditions/pediatric-foot-conditions.html">Pediatric Foot Conditions</a></li>
+          <li><a href="conditions/skin-nail-conditions.html">Skin &amp; Nail Conditions</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Practice</div>
+        <ul class="footer-links">
+          <li><a href="dr-santopietro.html">About Dr. Santopietro</a></li>
+          <li><a href="location.html">Location &amp; Directions</a></li>
+          <li><a href="index.html#testimonials">Patient Reviews</a></li>
+          <li><a href="appointments.html">Request Appointment</a></li>
+          <li><a href="https://www.yourhealthfile.com/portal/login.jsp" target="_blank" rel="noopener">Patient Portal</a></li>
+          <li><a href="careers.html">Join Our Team</a></li>
+        </ul>
+      </div>
+    </div>
+    <div style="max-width:1200px; margin:0 auto;">
+      <div class="footer-bottom">
+        <span>© 2026 EvenKeel Podiatry. All rights reserved.</span>
+        <span>1180 Beacon St, Suite 4D · Brookline, MA 02446</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      var btn = document.getElementById('hamburger');
+      var menu = document.getElementById('mobileMenu');
+      var iconOpen = document.getElementById('iconOpen');
+      var iconClose = document.getElementById('iconClose');
+      var links = menu.querySelectorAll('.mobile-link');
+      function closeMenu() {
+        menu.classList.remove('open');
+        iconOpen.style.display = '';
+        iconClose.style.display = 'none';
+        btn.setAttribute('aria-expanded', 'false');
+      }
+      btn.addEventListener('click', function() {
+        var isOpen = menu.classList.toggle('open');
+        iconOpen.style.display = isOpen ? 'none' : '';
+        iconClose.style.display = isOpen ? '' : 'none';
+        btn.setAttribute('aria-expanded', isOpen);
+      });
+      links.forEach(function(link) { link.addEventListener('click', closeMenu); });
+      var condToggle = document.getElementById('conditionsToggle');
+      var condSub = document.getElementById('conditionsSub');
+      if (condToggle && condSub) {
+        condToggle.addEventListener('click', function() {
+          var isOpen = condSub.classList.toggle('open');
+          condToggle.classList.toggle('open', isOpen);
+          condToggle.setAttribute('aria-expanded', isOpen);
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>

@@ -4,8 +4,15 @@
   <link rel="icon" type="image/png" href="../favicon.png" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bunions & Hammertoes | EvenKeel Podiatry | Brookline, MA</title>
+  <title>Bunion &amp; Hammertoe Treatment | Brookline Podiatrist | EvenKeel Podiatry</title>
   <meta name="description" content="Bunion and hammertoe care from Dr. Frank Santopietro, Brookline podiatrist and Boston foot specialist. Conservative management and custom orthotics to slow progression and relieve pain.">
+  <link rel="canonical" href="https://evenkeelpodiatry.com/conditions/bunions-hammertoes.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="EvenKeel Podiatry" />
+  <meta property="og:title" content="Bunion &amp; Hammertoe Treatment | Brookline Podiatrist | EvenKeel Podiatry" />
+  <meta property="og:description" content="Bunion and hammertoe care from Dr. Frank Santopietro, Brookline podiatrist and Boston foot specialist. Conservative management and custom orthotics to slow progression and relieve pain." />
+  <meta property="og:url" content="https://evenkeelpodiatry.com/conditions/bunions-hammertoes.html" />
+  <meta property="og:image" content="https://evenkeelpodiatry.com/images/building2.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Josefin+Sans:wght@400&display=swap" rel="stylesheet">
@@ -143,58 +150,217 @@
       font-weight: 600;
     }
     sup.cite-ref a:hover { text-decoration: underline; }
+  
+    /* ── SHARED CHROME: nav dropdown, footer, FAQ, next steps ── */
+    .nav-links { gap: 1.4rem; }
+    .nav-links a { white-space: nowrap; }
+    .nav-links a[aria-current="page"] { color: var(--white); }
+    .nav-dropdown { position: relative; }
+    .nav-dropdown > a { display: flex; align-items: center; gap: 0.35rem; }
+    .nav-dropdown > a::after { content: ''; display: inline-block; border: 4px solid transparent; border-top-color: rgba(255,255,255,0.5); margin-top: 4px; transition: border-top-color 0.2s; }
+    .nav-dropdown:hover > a::after, .nav-dropdown:focus-within > a::after { border-top-color: var(--white); }
+    .dropdown-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: rgba(13,31,45,0.98); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 14px 0 0.5rem; min-width: 240px; z-index: 200; list-style: none; }
+    .dropdown-menu li a { display: block; color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.85rem; font-weight: 500; padding: 0.65rem 1.25rem; transition: color 0.15s, background 0.15s; white-space: nowrap; }
+    .dropdown-menu li a:hover { color: var(--white); background: rgba(255,255,255,0.05); }
+    .dropdown-menu li.dropdown-divider { border-top: 1px solid rgba(255,255,255,0.08); margin-top: 0.35rem; padding-top: 0.35rem; }
+    .dropdown-menu li.dropdown-divider a { color: var(--teal-light); }
+    .nav-dropdown:hover .dropdown-menu, .nav-dropdown:focus-within .dropdown-menu { display: block; }
+    .nav-mobile { max-height: calc(100vh - 68px); overflow-y: auto; }
+    @media (max-width: 1000px) { .nav-links { display: none; } .nav-hamburger { display: block; } }
+    .footer-desc a { color: rgba(255,255,255,0.55); text-decoration: none; }
+    .footer-desc a:hover { color: var(--white); }
+
+    .faq-section { padding: 5rem 2rem; background: var(--white); }
+    .faq-list { max-width: 820px; margin-top: 2rem; border-top: 1px solid var(--border); }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1.25rem 2.5rem 1.25rem 0; font-weight: 600; font-size: 1rem; color: var(--navy); position: relative; line-height: 1.45; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; position: absolute; right: 0.25rem; top: 50%; transform: translateY(-50%); font-size: 1.4rem; font-weight: 300; color: var(--teal); }
+    .faq-item[open] summary::after { content: '\2212'; }
+    .faq-item summary:hover { color: var(--teal); }
+    .faq-answer { padding: 0 0 1.4rem; font-size: 0.93rem; color: var(--muted); line-height: 1.8; max-width: 760px; }
+    .faq-answer a { color: var(--teal); }
+
+    .next-steps { padding: 4.5rem 2rem; background: var(--teal-pale); }
+    .next-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 1.25rem; margin-top: 2rem; }
+    .next-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.75rem; display: flex; flex-direction: column; gap: 0.6rem; text-decoration: none; transition: box-shadow 0.2s, transform 0.2s; }
+    .next-card:hover { box-shadow: 0 6px 24px rgba(13,31,45,0.08); transform: translateY(-2px); }
+    .next-card.featured { background: var(--navy); border-color: var(--navy); }
+    .next-card-tag { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+    .next-card.featured .next-card-tag { color: var(--teal-light); }
+    .next-card-title { font-family: 'DM Serif Display', serif; font-size: 1.25rem; color: var(--navy); line-height: 1.25; }
+    .next-card.featured .next-card-title { color: var(--white); }
+    .next-card p { font-size: 0.875rem; color: var(--muted); line-height: 1.65; }
+    .next-card.featured p { color: rgba(255,255,255,0.65); }
+    .next-card-link { margin-top: auto; padding-top: 0.5rem; font-size: 0.82rem; font-weight: 600; color: var(--teal); }
+    .next-card.featured .next-card-link { color: var(--teal-light); }
+    .related-row { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-top: 1.75rem; font-size: 0.85rem; color: var(--muted); }
+    .related-chip { background: var(--white); border: 1px solid var(--border); border-radius: 20px; padding: 0.4rem 0.9rem; color: var(--navy); text-decoration: none; font-weight: 500; font-size: 0.82rem; transition: border-color 0.2s; }
+    .related-chip:hover { border-color: var(--teal); }
+    @media (max-width: 900px) { .next-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 700px) { .faq-section, .next-steps { padding: 3rem 1.25rem; } }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://evenkeelpodiatry.com/conditions/bunions-hammertoes.html",
+      "url": "https://evenkeelpodiatry.com/conditions/bunions-hammertoes.html",
+      "name": "Bunion & Hammertoe Treatment | Brookline Podiatrist | EvenKeel Podiatry",
+      "description": "Bunion and hammertoe care from Dr. Frank Santopietro, Brookline podiatrist and Boston foot specialist. Conservative management and custom orthotics to slow progression and relieve pain.",
+      "headline": "Bunions & Hammertoes",
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Hallux valgus"
+      },
+      "audience": {
+        "@type": "Patient"
+      },
+      "publisher": {
+        "@id": "https://evenkeelpodiatry.com/#practice"
+      },
+      "specialty": "Podiatric"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can orthotics fix a bunion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Orthotics cannot reverse an established bunion, but they can slow its progression and relieve pain by stabilizing the first ray and controlling the pronation that drives the big toe sideways. The earlier they're started, the more they can help."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do tight shoes cause bunions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Narrow, pointed, or high-heeled shoes contribute and speed progression, but they're not the whole story. Underlying foot mechanics, particularly hypermobility of the first ray, largely determine who develops bunions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is bunion or hammertoe surgery necessary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When a committed trial of conservative care doesn't give adequate relief, or a rigid deformity keeps causing pain. In that case Dr. Santopietro discusses the surgical options and refers you to trusted Boston-area foot and ankle surgeons."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What shoes are best for bunions and hammertoes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look for a wide, deep toe box that doesn't press on the bunion or the tops of buckled toes, and a lace-up closure for a secure fit. Our footwear guide lists what to look for and local stores that fit wider widths."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://evenkeelpodiatry.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services & Conditions",
+          "item": "https://evenkeelpodiatry.com/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bunions & Hammertoes",
+          "item": "https://evenkeelpodiatry.com/conditions/bunions-hammertoes.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
-<nav id="mainNav">
-  <div class="nav-inner">
-    <a href="../index.html" class="nav-logo">
-      <span class="nav-logo-brand">evenkeel</span>
-      <span class="nav-logo-suffix">Podiatry</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="../index.html">Home</a></li>
-      <li><a href="sports-injuries-achilles.html">Sports Injuries</a></li>
-      <li><a href="heel-pain.html">Heel Pain</a></li>
-      <li><a href="bunions-hammertoes.html">Bunions &amp; Hammertoes</a></li>
-      <li><a href="flat-feet-arch-pain.html">Flat Feet</a></li>
-      <li><a href="diabetic-foot-care.html">Diabetic Foot Care</a></li>
-      <li><a href="pediatric-foot-conditions.html">Pediatric</a></li>
-      <li><a href="skin-nail-conditions.html">Skin &amp; Nails</a></li>
-      <li><a href="../appointments.html" class="nav-cta">Book Appointment</a></li>
+  <!-- NAV -->
+  <nav id="mainNav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo" aria-label="EvenKeel Podiatry home">
+        <span class="nav-logo-brand">evenkeel</span>
+        <span class="nav-logo-suffix">Podiatry</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../custom-orthotics.html">Custom Orthotics</a></li>
+        <li class="nav-dropdown">
+          <a href="../services.html">What We Treat</a>
+          <ul class="dropdown-menu">
+            <li><a href="../conditions/heel-pain.html">Heel Pain &amp; Plantar Fasciitis</a></li>
+            <li><a href="../conditions/sports-injuries-achilles.html">Sports Injuries &amp; Achilles</a></li>
+            <li><a href="../conditions/bunions-hammertoes.html" aria-current="page">Bunions &amp; Hammertoes</a></li>
+            <li><a href="../conditions/flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a></li>
+            <li><a href="../conditions/diabetic-foot-care.html">Diabetic Foot Care</a></li>
+            <li><a href="../conditions/pediatric-foot-conditions.html">Pediatric Foot Conditions</a></li>
+            <li><a href="../conditions/skin-nail-conditions.html">Skin &amp; Nail Conditions</a></li>
+            <li class="dropdown-divider"><a href="../services.html">All Services &amp; Conditions →</a></li>
+          </ul>
+        </li>
+        <li><a href="../dr-santopietro.html">Dr. Santopietro</a></li>
+        <li><a href="../location.html">Location</a></li>
+        <li><a href="../footwear.html">Footwear Guide</a></li>
+        <li><a href="../appointments.html" class="nav-cta">Book Appointment</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <svg id="iconOpen" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="iconClose" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <ul>
+      <li><a href="../index.html" class="mobile-link">Home</a></li>
+      <li><a href="../custom-orthotics.html" class="mobile-link">Custom Orthotics</a></li>
+      <li>
+        <button class="mobile-accordion-toggle" id="conditionsToggle" aria-expanded="false">
+          What We Treat
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="mobile-sub" id="conditionsSub">
+          <a href="../conditions/heel-pain.html" class="mobile-link">Heel Pain &amp; Plantar Fasciitis</a>
+          <a href="../conditions/sports-injuries-achilles.html" class="mobile-link">Sports Injuries &amp; Achilles</a>
+          <a href="../conditions/bunions-hammertoes.html" class="mobile-link">Bunions &amp; Hammertoes</a>
+          <a href="../conditions/flat-feet-arch-pain.html" class="mobile-link">Flat Feet &amp; Arch Pain</a>
+          <a href="../conditions/diabetic-foot-care.html" class="mobile-link">Diabetic Foot Care</a>
+          <a href="../conditions/pediatric-foot-conditions.html" class="mobile-link">Pediatric Foot Conditions</a>
+          <a href="../conditions/skin-nail-conditions.html" class="mobile-link">Skin &amp; Nail Conditions</a>
+          <a href="../services.html" class="mobile-link">All Services &amp; Conditions</a>
+        </div>
+      </li>
+      <li><a href="../dr-santopietro.html" class="mobile-link">Dr. Santopietro</a></li>
+      <li><a href="../location.html" class="mobile-link">Location &amp; Directions</a></li>
+      <li><a href="../index.html#testimonials" class="mobile-link">Patient Reviews</a></li>
+      <li><a href="../footwear.html" class="mobile-link">Footwear Guide</a></li>
+      <li><a href="../appointments.html" class="nav-cta mobile-link">Book Appointment</a></li>
     </ul>
-    <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
-      <svg id="iconOpen" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-      <svg id="iconClose" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-    </button>
   </div>
-</nav>
-<div class="nav-mobile" id="mobileMenu">
-  <ul>
-    <li><a href="../index.html" class="mobile-link">Home</a></li>
-    <li><a href="sports-injuries-achilles.html" class="mobile-link">Sports Injuries</a></li>
-    <li><a href="heel-pain.html" class="mobile-link">Heel Pain &amp; Plantar Fasciitis</a></li>
-    <li><a href="bunions-hammertoes.html" class="mobile-link">Bunions &amp; Hammertoes</a></li>
-    <li><a href="flat-feet-arch-pain.html" class="mobile-link">Flat Feet &amp; Arch Pain</a></li>
-    <li><a href="diabetic-foot-care.html" class="mobile-link">Diabetic Foot Care</a></li>
-    <li><a href="pediatric-foot-conditions.html" class="mobile-link">Pediatric Foot Conditions</a></li>
-    <li><a href="skin-nail-conditions.html" class="mobile-link">Skin &amp; Nail Conditions</a></li>
-    <li><a href="../appointments.html" class="nav-cta mobile-link">Book Appointment</a></li>
-  </ul>
-</div>
 
-<!-- PAGE HEADER -->
-<header class="page-header">
+  <!-- PAGE HEADER -->
+  <header class="page-header">
   <div class="page-header-grid-bg"></div>
   <div class="page-header-inner">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../index.html">Home</a>
-      <span class="breadcrumb-sep">›</span>
-      <a href="../index.html#services">Conditions</a>
-      <span class="breadcrumb-sep">›</span>
-      <span>Bunions &amp; Hammertoes</span>
-    </nav>
+    <div class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="../services.html">Services &amp; Conditions</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Bunions &amp; Hammertoes</span>
+      </div>
     <div class="page-eyebrow">Conditions We Treat · Brookline Podiatrist</div>
     <h1>Bunions &amp; Hammertoes</h1>
     <p class="page-header-sub">Progressive structural deformities of the forefoot that respond well to early conservative management — custom orthotics can slow progression and relieve pain without surgery.</p>
@@ -451,6 +617,66 @@
     </div>
   </div>
 </section>
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="content-inner">
+      <div class="section-eyebrow">Patient Questions</div>
+      <h2 class="section-title">Bunions & Hammertoes: Common Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Can orthotics fix a bunion?</summary>
+          <div class="faq-answer">Orthotics cannot reverse an established bunion, but they can slow its progression and relieve pain by stabilizing the first ray and controlling the pronation that drives the big toe sideways. The earlier they're started, the more they can help.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Do tight shoes cause bunions?</summary>
+          <div class="faq-answer">Narrow, pointed, or high-heeled shoes contribute and speed progression, but they're not the whole story. Underlying foot mechanics, particularly hypermobility of the first ray, largely determine who develops bunions.</div>
+        </details>
+        <details class="faq-item">
+          <summary>When is bunion or hammertoe surgery necessary?</summary>
+          <div class="faq-answer">When a committed trial of conservative care doesn't give adequate relief, or a rigid deformity keeps causing pain. In that case Dr. Santopietro discusses the surgical options and refers you to trusted Boston-area foot and ankle surgeons.</div>
+        </details>
+        <details class="faq-item">
+          <summary>What shoes are best for bunions and hammertoes?</summary>
+          <div class="faq-answer">Look for a wide, deep toe box that doesn't press on the bunion or the tops of buckled toes, and a lace-up closure for a secure fit. Our <a href="../footwear.html">footwear guide</a> lists what to look for and local stores that fit wider widths.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXT STEPS -->
+  <section class="next-steps">
+    <div class="content-inner">
+      <div class="section-eyebrow">Next Steps</div>
+      <h2 class="section-title">Treat the Cause, Not Just the Symptom</h2>
+      <div class="next-grid">
+        <a class="next-card featured" href="../custom-orthotics.html">
+          <span class="next-card-tag">EvenKeel Custom Orthotics</span>
+          <span class="next-card-title">How Custom Orthotics Fit Into Your Care</span>
+          <p>Orthotics that stabilize the first ray and control pronation can slow bunion and hammertoe progression and take pressure off painful joints.</p>
+          <span class="next-card-link">Learn about our patented orthotic system →</span>
+        </a>
+        <a class="next-card" href="../dr-santopietro.html">
+          <span class="next-card-tag">Your Podiatrist</span>
+          <span class="next-card-title">Dr. Frank J. Santopietro, D.P.M.</span>
+          <p>In practice in Brookline since 1974 and team podiatrist for the New England Patriots for 25 years.</p>
+          <span class="next-card-link">Read his background →</span>
+        </a>
+        <a class="next-card" href="../location.html">
+          <span class="next-card-tag">Visit Us</span>
+          <span class="next-card-title">1180 Beacon St, Brookline</span>
+          <p>Steps from the Kent Street stop on the Green Line C branch, with metered parking on Beacon Street.</p>
+          <span class="next-card-link">Directions, parking &amp; T →</span>
+        </a>
+      </div>
+      <div class="related-row">
+        <span>Related conditions:</span>
+        <a class="related-chip" href="../conditions/flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a>
+        <a class="related-chip" href="../conditions/skin-nail-conditions.html">Skin &amp; Nail Conditions</a>
+        <a class="related-chip" href="../conditions/diabetic-foot-care.html">Diabetic Foot Care</a>
+      </div>
+    </div>
+  </section>
+
 
 <!-- CTA -->
 <section class="cta-band">
@@ -462,83 +688,89 @@
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div>
-      <div class="footer-brand-name">evenkeel<span class="suffix">Podiatry</span></div>
-      <p class="footer-desc">Boston podiatrist Dr. Frank J. Santopietro, D.P.M. — custom orthotics and sports medicine serving Greater Boston since 1974.</p>
-    </div>
-    <div>
-      <div class="footer-col-title">Conditions</div>
-      <ul class="footer-links">
-        <li><a href="heel-pain.html">Heel Pain</a></li>
-        <li><a href="sports-injuries-achilles.html">Sports Injuries</a></li>
-        <li><a href="bunions-hammertoes.html">Bunions &amp; Hammertoes</a></li>
-        <li><a href="diabetic-foot-care.html">Diabetic Foot Care</a></li>
-        <li><a href="flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a></li>
-        <li><a href="pediatric-foot-conditions.html">Pediatric Conditions</a></li>
-      </ul>
-    </div>
-    <div>
-      <div class="footer-col-title">Practice</div>
-      <ul class="footer-links">
-        <li><a href="../index.html#doctor">About Dr. Santopietro</a></li>
-        <li><a href="../index.html#orthotics">Custom Orthotics</a></li>
-        <li><a href="../index.html#testimonials">Patient Testimonials</a></li>
-        <li><a href="https://www.yourhealthfile.com/portal/login.jsp" target="_blank" rel="noopener">Patient Portal</a></li>
-      </ul>
-    </div>
-    <div>
-      <div class="footer-col-title">Contact</div>
-      <ul class="footer-links">
-        <li><a href="tel:6177340003">617.734.0003</a></li>
-        <li>Fax: 617.734.0683</li>
-        <li><a href="../appointments.html">Request Appointment</a></li>
-        <li><a href="https://maps.google.com/?q=1180+Beacon+St+Brookline+MA" target="_blank">Get Directions</a></li>
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand-name">evenkeel<span class="suffix">Podiatry</span></div>
+        <p class="footer-desc">Boston podiatrist Dr. Frank J. Santopietro, D.P.M. — custom orthotics and sports medicine serving Greater Boston since 1974.</p>
+        <p class="footer-desc" style="margin-top:1rem;"><a href="../location.html">1180 Beacon St, Suite 4D<br>Brookline, MA 02446</a><br><a href="tel:6177340003">617.734.0003</a> · Fax 617.734.0683</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="../custom-orthotics.html">Custom Orthotics</a></li>
+          <li><a href="../services.html">All Services</a></li>
+          <li><a href="../conditions/sports-injuries-achilles.html">Sports Medicine</a></li>
+          <li><a href="../conditions/diabetic-foot-care.html">Diabetic Foot Care</a></li>
+          <li><a href="../conditions/pediatric-foot-conditions.html">Pediatric Podiatry</a></li>
+          <li><a href="../footwear.html">Footwear Guide</a></li>
+          <li><a href="../biomechanics-course.html">For Practitioners</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Conditions</div>
+        <ul class="footer-links">
+          <li><a href="../conditions/heel-pain.html">Heel Pain &amp; Plantar Fasciitis</a></li>
+          <li><a href="../conditions/sports-injuries-achilles.html">Sports Injuries &amp; Achilles</a></li>
+          <li><a href="../conditions/bunions-hammertoes.html">Bunions &amp; Hammertoes</a></li>
+          <li><a href="../conditions/flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a></li>
+          <li><a href="../conditions/diabetic-foot-care.html">Diabetic Foot Care</a></li>
+          <li><a href="../conditions/pediatric-foot-conditions.html">Pediatric Foot Conditions</a></li>
+          <li><a href="../conditions/skin-nail-conditions.html">Skin &amp; Nail Conditions</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Practice</div>
+        <ul class="footer-links">
+          <li><a href="../dr-santopietro.html">About Dr. Santopietro</a></li>
+          <li><a href="../location.html">Location &amp; Directions</a></li>
+          <li><a href="../index.html#testimonials">Patient Reviews</a></li>
+          <li><a href="../appointments.html">Request Appointment</a></li>
+          <li><a href="https://www.yourhealthfile.com/portal/login.jsp" target="_blank" rel="noopener">Patient Portal</a></li>
           <li><a href="../careers.html">Join Our Team</a></li>
-      </ul>
+        </ul>
+      </div>
     </div>
-  </div>
-  <div style="max-width:1200px; margin:0 auto;">
-    <div class="footer-bottom">
-      <span>© 2025 EvenKeel Podiatry. All rights reserved.</span>
-      <span>1180 Beacon St, Suite 4D · Brookline, MA 02446</span>
+    <div style="max-width:1200px; margin:0 auto;">
+      <div class="footer-bottom">
+        <span>© 2026 EvenKeel Podiatry. All rights reserved.</span>
+        <span>1180 Beacon St, Suite 4D · Brookline, MA 02446</span>
+      </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
-<script>
-  (function() {
-    var btn = document.getElementById('hamburger');
-    var menu = document.getElementById('mobileMenu');
-    var iconOpen = document.getElementById('iconOpen');
-    var iconClose = document.getElementById('iconClose');
-    var links = menu.querySelectorAll('.mobile-link');
-    function closeMenu() {
-      menu.classList.remove('open');
-      iconOpen.style.display = '';
-      iconClose.style.display = 'none';
-      btn.setAttribute('aria-expanded', 'false');
-    }
-    btn.addEventListener('click', function() {
-      var isOpen = menu.classList.toggle('open');
-      iconOpen.style.display = isOpen ? 'none' : '';
-      iconClose.style.display = isOpen ? '' : 'none';
-      btn.setAttribute('aria-expanded', isOpen);
-    });
-    links.forEach(function(link) { link.addEventListener('click', closeMenu); });
-    var condToggle = document.getElementById('conditionsToggle');
-    var condSub = document.getElementById('conditionsSub');
-    if (condToggle && condSub) {
-      condToggle.addEventListener('click', function() {
-        var isOpen = condSub.classList.toggle('open');
-        condToggle.classList.toggle('open', isOpen);
-        condToggle.setAttribute('aria-expanded', isOpen);
+  <script>
+    (function() {
+      var btn = document.getElementById('hamburger');
+      var menu = document.getElementById('mobileMenu');
+      var iconOpen = document.getElementById('iconOpen');
+      var iconClose = document.getElementById('iconClose');
+      var links = menu.querySelectorAll('.mobile-link');
+      function closeMenu() {
+        menu.classList.remove('open');
+        iconOpen.style.display = '';
+        iconClose.style.display = 'none';
+        btn.setAttribute('aria-expanded', 'false');
+      }
+      btn.addEventListener('click', function() {
+        var isOpen = menu.classList.toggle('open');
+        iconOpen.style.display = isOpen ? 'none' : '';
+        iconClose.style.display = isOpen ? '' : 'none';
+        btn.setAttribute('aria-expanded', isOpen);
       });
-    }
-  })();
-</script>
+      links.forEach(function(link) { link.addEventListener('click', closeMenu); });
+      var condToggle = document.getElementById('conditionsToggle');
+      var condSub = document.getElementById('conditionsSub');
+      if (condToggle && condSub) {
+        condToggle.addEventListener('click', function() {
+          var isOpen = condSub.classList.toggle('open');
+          condToggle.classList.toggle('open', isOpen);
+          condToggle.setAttribute('aria-expanded', isOpen);
+        });
+      }
+    })();
+  </script>
 
 </body>
 </html>

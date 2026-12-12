@@ -5,7 +5,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Skin &amp; Nail Conditions | Brookline Podiatrist | EvenKeel Podiatry</title>
-  <meta name="description" content="Treatment for plantar warts, ingrown toenails, heel fissures, and nail conditions from Dr. Frank Santopietro, Brookline podiatrist. Conservative care for common skin and nail problems of the foot." />
+  <meta name="description" content="Treatment for plantar warts, ingrown toenails, heel fissures, calluses, and nail conditions from Dr. Frank Santopietro, Brookline podiatrist. We treat the lesion and correct the gait and biomechanical forces that cause it to keep coming back." />
+  <link rel="canonical" href="https://evenkeelpodiatry.com/conditions/skin-nail-conditions.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="EvenKeel Podiatry" />
+  <meta property="og:title" content="Skin &amp; Nail Conditions | Brookline Podiatrist | EvenKeel Podiatry" />
+  <meta property="og:description" content="Treatment for plantar warts, ingrown toenails, heel fissures, calluses, and nail conditions from Dr. Frank Santopietro, Brookline podiatrist. We treat the lesion and correct the gait and biomechanical forces that cause it to keep coming back." />
+  <meta property="og:url" content="https://evenkeelpodiatry.com/conditions/skin-nail-conditions.html" />
+  <meta property="og:image" content="https://evenkeelpodiatry.com/images/building2.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Josefin+Sans:wght@400&display=swap" rel="stylesheet" />
@@ -107,6 +114,22 @@
 
     /* CONDITIONS GRID */
     .alt-section { padding: 4rem 2rem; background: var(--sand); }
+
+    /* WHAT TO EXPECT */
+    .expect-section { padding: 4.5rem 2rem; background: var(--navy-mid); color: var(--white); }
+    .expect-section .section-eyebrow { color: var(--teal-light); }
+    .expect-section .section-title { color: var(--white); }
+    .expect-lead { font-size: 1.05rem; color: rgba(255,255,255,0.82); line-height: 1.8; font-weight: 300; max-width: 780px; margin-bottom: 1rem; }
+    .expect-lead strong { color: var(--white); font-weight: 500; }
+    .expect-pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin: 2.25rem 0 2rem; }
+    .expect-pillar { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; padding: 1.5rem; }
+    .expect-pillar.featured { background: rgba(42,127,127,0.22); border-color: var(--teal-light); }
+    .expect-pillar-num { font-family: 'DM Serif Display', serif; font-size: 1.6rem; color: var(--teal-light); line-height: 1; margin-bottom: 0.6rem; }
+    .expect-pillar-title { font-weight: 600; font-size: 1rem; color: var(--white); margin-bottom: 0.4rem; }
+    .expect-pillar p { font-size: 0.875rem; color: rgba(255,255,255,0.72); line-height: 1.65; }
+    .expect-note { font-size: 0.9rem; color: rgba(255,255,255,0.7); line-height: 1.7; max-width: 780px; border-left: 3px solid var(--teal-light); padding-left: 1.1rem; }
+    .expect-note a { color: var(--teal-light); }
+    @media (max-width: 860px) { .expect-pillars { grid-template-columns: 1fr; } .expect-section { padding: 3rem 1.25rem; } }
     .symptoms-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
     .symptom-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
     .symptom-icon { width: 44px; height: 44px; background: var(--teal-pale); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
@@ -195,33 +218,169 @@
       font-weight: 600;
     }
     sup.cite-ref a:hover { text-decoration: underline; }
+  
+    /* ── SHARED CHROME: nav dropdown, footer, FAQ, next steps ── */
+    .nav-links { gap: 1.4rem; }
+    .nav-links a { white-space: nowrap; }
+    .nav-links a[aria-current="page"] { color: var(--white); }
+    .nav-dropdown { position: relative; }
+    .nav-dropdown > a { display: flex; align-items: center; gap: 0.35rem; }
+    .nav-dropdown > a::after { content: ''; display: inline-block; border: 4px solid transparent; border-top-color: rgba(255,255,255,0.5); margin-top: 4px; transition: border-top-color 0.2s; }
+    .nav-dropdown:hover > a::after, .nav-dropdown:focus-within > a::after { border-top-color: var(--white); }
+    .dropdown-menu { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: rgba(13,31,45,0.98); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 14px 0 0.5rem; min-width: 240px; z-index: 200; list-style: none; }
+    .dropdown-menu li a { display: block; color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.85rem; font-weight: 500; padding: 0.65rem 1.25rem; transition: color 0.15s, background 0.15s; white-space: nowrap; }
+    .dropdown-menu li a:hover { color: var(--white); background: rgba(255,255,255,0.05); }
+    .dropdown-menu li.dropdown-divider { border-top: 1px solid rgba(255,255,255,0.08); margin-top: 0.35rem; padding-top: 0.35rem; }
+    .dropdown-menu li.dropdown-divider a { color: var(--teal-light); }
+    .nav-dropdown:hover .dropdown-menu, .nav-dropdown:focus-within .dropdown-menu { display: block; }
+    .nav-mobile { max-height: calc(100vh - 68px); overflow-y: auto; }
+    @media (max-width: 1000px) { .nav-links { display: none; } .nav-hamburger { display: block; } }
+    .footer-desc a { color: rgba(255,255,255,0.55); text-decoration: none; }
+    .footer-desc a:hover { color: var(--white); }
+
+    .faq-section { padding: 5rem 2rem; background: var(--white); }
+    .faq-list { max-width: 820px; margin-top: 2rem; border-top: 1px solid var(--border); }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1.25rem 2.5rem 1.25rem 0; font-weight: 600; font-size: 1rem; color: var(--navy); position: relative; line-height: 1.45; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; position: absolute; right: 0.25rem; top: 50%; transform: translateY(-50%); font-size: 1.4rem; font-weight: 300; color: var(--teal); }
+    .faq-item[open] summary::after { content: '\2212'; }
+    .faq-item summary:hover { color: var(--teal); }
+    .faq-answer { padding: 0 0 1.4rem; font-size: 0.93rem; color: var(--muted); line-height: 1.8; max-width: 760px; }
+    .faq-answer a { color: var(--teal); }
+
+    .next-steps { padding: 4.5rem 2rem; background: var(--teal-pale); }
+    .next-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 1.25rem; margin-top: 2rem; }
+    .next-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 1.75rem; display: flex; flex-direction: column; gap: 0.6rem; text-decoration: none; transition: box-shadow 0.2s, transform 0.2s; }
+    .next-card:hover { box-shadow: 0 6px 24px rgba(13,31,45,0.08); transform: translateY(-2px); }
+    .next-card.featured { background: var(--navy); border-color: var(--navy); }
+    .next-card-tag { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+    .next-card.featured .next-card-tag { color: var(--teal-light); }
+    .next-card-title { font-family: 'DM Serif Display', serif; font-size: 1.25rem; color: var(--navy); line-height: 1.25; }
+    .next-card.featured .next-card-title { color: var(--white); }
+    .next-card p { font-size: 0.875rem; color: var(--muted); line-height: 1.65; }
+    .next-card.featured p { color: rgba(255,255,255,0.65); }
+    .next-card-link { margin-top: auto; padding-top: 0.5rem; font-size: 0.82rem; font-weight: 600; color: var(--teal); }
+    .next-card.featured .next-card-link { color: var(--teal-light); }
+    .related-row { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-top: 1.75rem; font-size: 0.85rem; color: var(--muted); }
+    .related-chip { background: var(--white); border: 1px solid var(--border); border-radius: 20px; padding: 0.4rem 0.9rem; color: var(--navy); text-decoration: none; font-weight: 500; font-size: 0.82rem; transition: border-color 0.2s; }
+    .related-chip:hover { border-color: var(--teal); }
+    @media (max-width: 900px) { .next-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 700px) { .faq-section, .next-steps { padding: 3rem 1.25rem; } }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://evenkeelpodiatry.com/conditions/skin-nail-conditions.html",
+      "url": "https://evenkeelpodiatry.com/conditions/skin-nail-conditions.html",
+      "name": "Skin & Nail Conditions | Brookline Podiatrist | EvenKeel Podiatry",
+      "description": "Treatment for plantar warts, ingrown toenails, heel fissures, calluses, and nail conditions from Dr. Frank Santopietro, Brookline podiatrist. We treat the lesion and correct the gait and biomechanical forces that cause it to keep coming back.",
+      "headline": "Skin & Nail Conditions of the Foot",
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Onychocryptosis"
+      },
+      "audience": {
+        "@type": "Patient"
+      },
+      "publisher": {
+        "@id": "https://evenkeelpodiatry.com/#practice"
+      },
+      "specialty": "Podiatric"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you offer routine nail trimming?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EvenKeel is not a routine nail-trimming or palliative care practice. We treat the skin or nail problem you came in with, and we recommend a plan to correct the gait and mechanics that cause it. If you only want routine trimming with no further evaluation, a general podiatry practice may suit you better."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my callus keep coming back?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because a callus is a map of where your foot is overloaded. Trimming it gives relief, but the skin will thicken again until the pressure changes. Correcting how the foot bears weight, usually with stretching and custom orthotics, is what breaks the cycle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I cut out an ingrown toenail myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Please don't. Home \"surgery\" with nail scissors is one of the most reliable ways to turn a manageable nail problem into an infection that needs antibiotics. Office treatment takes minutes, and a partial nail avulsion with matrixectomy can permanently fix recurring ingrown nails."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are plantar warts treated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Treatment depends on the wart's size, duration, and your health. Options include topical salicylic acid, cryotherapy, and other destructive techniques after in-office debridement. Offloading warts that sit under high-pressure spots makes them less painful during treatment."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://evenkeelpodiatry.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services & Conditions",
+          "item": "https://evenkeelpodiatry.com/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Skin & Nail Conditions",
+          "item": "https://evenkeelpodiatry.com/conditions/skin-nail-conditions.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
   <!-- NAV -->
   <nav id="mainNav">
     <div class="nav-inner">
-      <a href="../index.html" class="nav-logo">
+      <a href="../index.html" class="nav-logo" aria-label="EvenKeel Podiatry home">
         <span class="nav-logo-brand">evenkeel</span>
         <span class="nav-logo-suffix">Podiatry</span>
       </a>
       <ul class="nav-links">
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../index.html#services">Services</a></li>
-        <li><a href="../index.html#doctor">Dr. Santopietro</a></li>
+        <li><a href="../custom-orthotics.html">Custom Orthotics</a></li>
         <li class="nav-dropdown">
-          <a href="#">What We Treat</a>
+          <a href="../services.html">What We Treat</a>
           <ul class="dropdown-menu">
-            <li><a href="heel-pain.html">Heel Pain &amp; Plantar Fasciitis</a></li>
-            <li><a href="sports-injuries-achilles.html">Sports Injuries</a></li>
-            <li><a href="bunions-hammertoes.html">Bunions &amp; Hammertoes</a></li>
-            <li><a href="flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a></li>
-            <li><a href="diabetic-foot-care.html">Diabetic Foot Care</a></li>
-            <li><a href="pediatric-foot-conditions.html">Pediatric Foot Conditions</a></li>
-            <li><a href="skin-nail-conditions.html">Skin &amp; Nail Conditions</a></li>
+            <li><a href="../conditions/heel-pain.html">Heel Pain &amp; Plantar Fasciitis</a></li>
+            <li><a href="../conditions/sports-injuries-achilles.html">Sports Injuries &amp; Achilles</a></li>
+            <li><a href="../conditions/bunions-hammertoes.html">Bunions &amp; Hammertoes</a></li>
+            <li><a href="../conditions/flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a></li>
+            <li><a href="../conditions/diabetic-foot-care.html">Diabetic Foot Care</a></li>
+            <li><a href="../conditions/pediatric-foot-conditions.html">Pediatric Foot Conditions</a></li>
+            <li><a href="../conditions/skin-nail-conditions.html" aria-current="page">Skin &amp; Nail Conditions</a></li>
+            <li class="dropdown-divider"><a href="../services.html">All Services &amp; Conditions →</a></li>
           </ul>
         </li>
+        <li><a href="../dr-santopietro.html">Dr. Santopietro</a></li>
+        <li><a href="../location.html">Location</a></li>
         <li><a href="../footwear.html">Footwear Guide</a></li>
         <li><a href="../appointments.html" class="nav-cta">Book Appointment</a></li>
       </ul>
@@ -234,39 +393,27 @@
   <div class="nav-mobile" id="mobileMenu">
     <ul>
       <li><a href="../index.html" class="mobile-link">Home</a></li>
-      <li><a href="../index.html#services" class="mobile-link">Services</a></li>
-      <li><a href="../index.html#doctor" class="mobile-link">Dr. Santopietro</a></li>
+      <li><a href="../custom-orthotics.html" class="mobile-link">Custom Orthotics</a></li>
       <li>
         <button class="mobile-accordion-toggle" id="conditionsToggle" aria-expanded="false">
           What We Treat
           <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
         <div class="mobile-sub" id="conditionsSub">
-          <a href="heel-pain.html" class="mobile-link">Heel Pain &amp; Plantar Fasciitis</a>
-          <a href="sports-injuries-achilles.html" class="mobile-link">Sports Injuries</a>
-          <a href="bunions-hammertoes.html" class="mobile-link">Bunions &amp; Hammertoes</a>
-          <a href="flat-feet-arch-pain.html" class="mobile-link">Flat Feet &amp; Arch Pain</a>
-          <a href="diabetic-foot-care.html" class="mobile-link">Diabetic Foot Care</a>
-          <a href="pediatric-foot-conditions.html" class="mobile-link">Pediatric Foot Conditions</a>
-          <a href="skin-nail-conditions.html" class="mobile-link">Skin &amp; Nail Conditions</a>
+          <a href="../conditions/heel-pain.html" class="mobile-link">Heel Pain &amp; Plantar Fasciitis</a>
+          <a href="../conditions/sports-injuries-achilles.html" class="mobile-link">Sports Injuries &amp; Achilles</a>
+          <a href="../conditions/bunions-hammertoes.html" class="mobile-link">Bunions &amp; Hammertoes</a>
+          <a href="../conditions/flat-feet-arch-pain.html" class="mobile-link">Flat Feet &amp; Arch Pain</a>
+          <a href="../conditions/diabetic-foot-care.html" class="mobile-link">Diabetic Foot Care</a>
+          <a href="../conditions/pediatric-foot-conditions.html" class="mobile-link">Pediatric Foot Conditions</a>
+          <a href="../conditions/skin-nail-conditions.html" class="mobile-link">Skin &amp; Nail Conditions</a>
+          <a href="../services.html" class="mobile-link">All Services &amp; Conditions</a>
         </div>
       </li>
+      <li><a href="../dr-santopietro.html" class="mobile-link">Dr. Santopietro</a></li>
+      <li><a href="../location.html" class="mobile-link">Location &amp; Directions</a></li>
+      <li><a href="../index.html#testimonials" class="mobile-link">Patient Reviews</a></li>
       <li><a href="../footwear.html" class="mobile-link">Footwear Guide</a></li>
-      <li><a href="../appointments.html" class="nav-cta mobile-link">Book Appointment</a></li>
-    </ul>
-  </div>
-
-  </nav>
-  <div class="nav-mobile" id="mobileMenu">
-    <ul>
-      <li><a href="../index.html" class="mobile-link">Home</a></li>
-      <li><a href="sports-injuries-achilles.html" class="mobile-link">Sports Injuries</a></li>
-      <li><a href="heel-pain.html" class="mobile-link">Heel Pain &amp; Plantar Fasciitis</a></li>
-      <li><a href="bunions-hammertoes.html" class="mobile-link">Bunions &amp; Hammertoes</a></li>
-      <li><a href="flat-feet-arch-pain.html" class="mobile-link">Flat Feet &amp; Arch Pain</a></li>
-      <li><a href="diabetic-foot-care.html" class="mobile-link">Diabetic Foot Care</a></li>
-      <li><a href="pediatric-foot-conditions.html" class="mobile-link">Pediatric Foot Conditions</a></li>
-      <li><a href="skin-nail-conditions.html" class="mobile-link">Skin &amp; Nail Conditions</a></li>
       <li><a href="../appointments.html" class="nav-cta mobile-link">Book Appointment</a></li>
     </ul>
   </div>
@@ -278,15 +425,43 @@
       <div class="breadcrumb">
         <a href="../index.html">Home</a>
         <span class="breadcrumb-sep">/</span>
-        <span>Conditions</span>
+        <a href="../services.html">Services &amp; Conditions</a>
         <span class="breadcrumb-sep">/</span>
-        <span>Skin &amp; Nail</span>
+        <span>Skin &amp; Nail Conditions</span>
       </div>
       <div class="page-eyebrow">Conditions We Treat · Brookline Podiatrist</div>
       <h1>Skin &amp; Nail Conditions of the Foot</h1>
-      <p class="page-header-sub">Plantar warts, ingrown toenails, heel fissures, calluses, and nail disorders — common conditions that deserve proper care, not improvised home treatment.</p>
+      <p class="page-header-sub">Plantar warts, ingrown toenails, heel fissures, calluses, and nail disorders — treated at the surface, and resolved at the source by correcting the gait and biomechanical forces that drive them.</p>
     </div>
   </header>
+
+  <!-- WHAT TO EXPECT -->
+  <section class="expect-section">
+    <div class="content-inner">
+      <div class="section-eyebrow">Before You Book · What to Expect</div>
+      <h2 class="section-title">We Treat the Nail. Then We Treat the Reason It Hurts.</h2>
+      <p class="expect-lead">Yes, we treat skin and nail conditions, and we see many diabetic patients. But EvenKeel is <strong>not a routine nail-trimming or palliative care practice</strong>. Dr. Santopietro will not trim a nail or pare a callus and send you home to come back in six weeks for the same thing.</p>
+      <p class="expect-lead">Most calluses, corns, ingrown nails, and heel fissures are caused by how your foot moves and bears weight. So if you come to us, you can expect Dr. Santopietro to treat the problem you came in with <strong>and</strong> recommend a plan to correct what's causing it:</p>
+      <div class="expect-pillars">
+        <div class="expect-pillar">
+          <div class="expect-pillar-num">01</div>
+          <div class="expect-pillar-title">Conservative Treatment First</div>
+          <p>In-office care for immediate relief, such as debridement, nail care, or wart treatment, along with footwear guidance. We do not jump to surgery.</p>
+        </div>
+        <div class="expect-pillar">
+          <div class="expect-pillar-num">02</div>
+          <div class="expect-pillar-title">Stretching &amp; Mobility</div>
+          <p>A tight calf or a stiff big-toe joint pushes extra load onto the forefoot and toes. A targeted stretching routine is part of almost every plan.</p>
+        </div>
+        <div class="expect-pillar featured">
+          <div class="expect-pillar-num">03</div>
+          <div class="expect-pillar-title">Custom Foot Orthotic Therapy</div>
+          <p>This is what we do best. Custom orthotics take pressure off the spots where lesions form and control the motion that drives them. For most patients with recurring skin and nail problems, this is the recommendation.</p>
+        </div>
+      </div>
+      <p class="expect-note">If you only want routine trimming with no further evaluation, a general podiatry practice may suit you better. If you're tired of returning for the same callus, the same ingrown nail, or the same cracked heel, our approach is built for you. Diabetic patients should also see our <a href="diabetic-foot-care.html">Diabetic Foot Care</a> page.</p>
+    </div>
+  </section>
 
   <!-- OVERVIEW -->
   <section class="content-section">
@@ -328,7 +503,7 @@
               </div>
               <div>
                 <div class="fact-label">Treatment Approach</div>
-                <div class="fact-value">Conservative and minimally invasive; in-office procedures for nails and warts</div>
+                <div class="fact-value">Gait and biomechanical evaluation to find the cause; in-office treatment for immediate relief; stretching and custom orthotic therapy to prevent recurrence</div>
               </div>
             </div>
           </div>
@@ -338,9 +513,11 @@
           <p>The skin and nails of the foot endure a level of mechanical stress, moisture, and microbial exposure that no other part of the body experiences. The plantar surface bears the full weight of the body with every step; the nails of the toes are subject to repetitive trauma from footwear and athletic activity; and the warm, enclosed environment inside a shoe creates conditions that favor fungal and viral colonization. These factors explain why skin and nail conditions of the foot are among the most common reasons patients seek podiatric care — and why many are chronic or recurrent when not treated properly.</p>
           <p>Plantar verrucae (warts), ingrown toenails (onychocryptosis), heel fissures, hyperkeratotic plantar lesions, and subungual nail disorders are distinct clinical entities with different causes, different natural histories, and different treatment requirements. What they share is a tendency to be underestimated: dismissed as cosmetic nuisances or addressed with over-the-counter products that are insufficient for clinical-grade disease. In patients with diabetes, peripheral vascular disease, or immunosuppression, these conditions carry significantly elevated risk of secondary infection and must be managed proactively.</p>
           <p>Dr. Santopietro evaluates and treats the full spectrum of foot skin and nail conditions at EvenKeel Podiatry. Accurate diagnosis — distinguishing, for instance, a verruca from a callus with a necrotic core, or an onychomycotic nail from a traumatic subungual hematoma — is the essential first step before any treatment is initiated.</p>
+          <p>What sets our approach apart is what comes next. The skin and nails of the foot are a record of how that foot moves. A callus forms exactly where the foot is overloaded during each step. An ingrown toenail is often pressed into its groove by a foot that rolls in excessively at push-off. A thickened nail is frequently the product of the toe striking the shoe thousands of times a day. Treating these lesions without asking <em>why they formed where they did</em> is why so many patients return for the same problem month after month. That is why every evaluation at EvenKeel includes an assessment of gait and foot mechanics, so we correct the forces that produce the lesion as well as treating the lesion itself.</p>
           <div class="inline-highlight">
-            "Home 'surgery' on an ingrown toenail with nail scissors and a family member's guidance is one of the most reliable ways to convert a manageable nail problem into a soft-tissue infection requiring antibiotics. Office treatment takes minutes and resolves the problem correctly."
+            Debridement, nail procedures, and topical treatment provide relief. Correcting how the foot bears weight and moves is what keeps the problem from coming back.
           </div>
+          <p>Prompt professional care also matters. Home "surgery" on an ingrown toenail with nail scissors is one of the most reliable ways to turn a manageable nail problem into a soft-tissue infection requiring antibiotics. Office treatment takes minutes and resolves the problem correctly.</p>
         </div>
       </div>
     </div>
@@ -351,42 +528,42 @@
     <div class="content-inner">
       <div class="section-eyebrow">Conditions We Treat</div>
       <h2 class="section-title">Skin &amp; Nail Diagnoses</h2>
-      <p class="section-lead">Each of these conditions presents with characteristic features that guide diagnosis and treatment. Early evaluation avoids the complications that arise from delayed or incorrect management.</p>
+      <p class="section-lead">Each of these conditions presents with characteristic features that guide diagnosis and treatment. Nearly all of them are shaped by mechanical forces, meaning where and how the foot is loaded during walking. That is why gait and biomechanics are part of how we treat every one.</p>
       <div class="symptoms-grid">
         <div class="symptom-card">
           <div class="symptom-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/></svg>
           </div>
           <div class="symptom-title">Verruca / Plantar Warts</div>
-          <p class="symptom-desc">Viral lesions on the plantar surface caused by human papillomavirus (HPV). Present as firm, hyperkeratotic growths with a disrupted skin line pattern and pinpoint hemorrhagic dots on debridement. Often painful with direct pressure. Mosaic warts (clusters) are more treatment-resistant. Clinical diagnosis distinguishes them from calluses; treatment options include topical salicylic acid, cryotherapy, and other destructive modalities.</p>
+          <p class="symptom-desc">Viral lesions on the plantar surface caused by human papillomavirus (HPV). Present as firm, hyperkeratotic growths with a disrupted skin line pattern and pinpoint hemorrhagic dots on debridement. Often painful with direct pressure. Mosaic warts (clusters) are more treatment-resistant. While the virus is the cause, mechanics determine how much a wart hurts: warts under high-pressure zones are driven inward with every step, becoming more painful and harder to treat. Clinical diagnosis distinguishes them from calluses; treatment combines topical salicylic acid, cryotherapy, or other destructive modalities with offloading of the affected area.</p>
         </div>
         <div class="symptom-card">
           <div class="symptom-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
           </div>
           <div class="symptom-title">Heel Fissures</div>
-          <p class="symptom-desc">Cracks in the hyperkeratotic rim of skin surrounding the heel, caused by a combination of excessive callus formation, reduced skin elasticity, and the splaying of heel fat pad tissue with weight-bearing. Superficial fissures are a cosmetic and comfort issue; deep fissures that penetrate the dermis are painful, can bleed, and represent an infection risk — particularly in diabetic patients. Regular debridement, moisture management, and offloading address the underlying tissue pathology.</p>
+          <p class="symptom-desc">Cracks in the hyperkeratotic rim of skin surrounding the heel, caused by a combination of excessive callus formation, reduced skin elasticity, and the splaying of heel fat pad tissue with weight-bearing. Superficial fissures are a cosmetic and comfort issue; deep fissures that penetrate the dermis are painful, can bleed, and represent an infection risk — particularly in diabetic patients. The way the heel strikes the ground matters: an unstable heel strike or excessive motion at the rearfoot increases the shear and splaying forces that open fissures. Debridement and moisture management treat the skin; stabilizing the heel during gait addresses why it keeps cracking.</p>
         </div>
         <div class="symptom-card">
           <div class="symptom-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="8" height="12" rx="2"/><line x1="6" y1="8" x2="14" y2="8"/><line x1="10" y1="15" x2="10" y2="18"/><line x1="7" y1="18" x2="13" y2="18"/></svg>
           </div>
           <div class="symptom-title">Onychocryptosis / Ingrown Toenails</div>
-          <p class="symptom-desc">The nail plate pierces or presses into the periungual skin of the nail groove, producing pain, inflammation, and — in more advanced cases — infection with granulation tissue (paronychia). Most commonly involves the great toenail medial or lateral border. Contributing factors include improper nail trimming technique, tight footwear, nail curvature, and trauma. Conservative treatment relieves symptoms in early cases; partial nail avulsion with matrixectomy provides permanent resolution of recurrent ingrown nails.</p>
+          <p class="symptom-desc">The nail plate pierces or presses into the periungual skin of the nail groove, producing pain, inflammation, and — in more advanced cases — infection with granulation tissue (paronychia). Most commonly involves the great toenail medial or lateral border. Contributing factors include improper nail trimming technique, tight footwear, nail curvature, and trauma, along with gait mechanics. Excessive pronation causes the foot to roll off the inside border of the great toe at push-off, forcing the skin of the nail fold up against the nail edge with every step. Conservative treatment relieves symptoms in early cases; partial nail avulsion with matrixectomy provides permanent resolution of recurrent ingrown nails.</p>
         </div>
         <div class="symptom-card">
           <div class="symptom-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
           </div>
           <div class="symptom-title">Subungual Conditions</div>
-          <p class="symptom-desc">A range of nail plate disorders including onychomycosis (fungal nail infection producing thickening, discoloration, and friability), subungual hematoma (blood trapped beneath the nail from trauma), and onychauxis (nail hypertrophy from chronic mechanical irritation). Accurate differentiation requires clinical evaluation and, in some cases, nail sampling for culture. Treatment is tailored to the diagnosis and the patient's overall health status.</p>
+          <p class="symptom-desc">A range of nail plate disorders including onychomycosis (fungal nail infection producing thickening, discoloration, and friability), subungual hematoma (blood trapped beneath the nail from trauma), and onychauxis (nail hypertrophy from chronic mechanical irritation). Repetitive toe-to-shoe contact, often from hammertoes, foot slide within the shoe, or an unstable gait, damages the nail bed and leaves the nail more vulnerable to fungal infection. Accurate differentiation requires clinical evaluation and, in some cases, nail sampling for culture. Treatment is tailored to the diagnosis and the patient's overall health status.</p>
         </div>
         <div class="symptom-card">
           <div class="symptom-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
           </div>
           <div class="symptom-title">Plantar Lesions &amp; Calluses</div>
-          <p class="symptom-desc">Hyperkeratotic tissue produced by the skin in response to abnormal or concentrated plantar pressure. Discrete calluses (tylomata) form beneath metatarsal heads, at the heel, or over bony prominences. Corns (helomata) are more focal, with a hard central nucleus. Although both are responses to mechanical overload, they differ in depth and treatment requirements. Enucleation and debridement provide immediate relief; correcting the underlying biomechanical pressure distribution with orthotics addresses the root cause and reduces recurrence.</p>
+          <p class="symptom-desc">Hyperkeratotic tissue produced by the skin in response to abnormal or concentrated plantar pressure. Discrete calluses (tylomata) form beneath metatarsal heads, at the heel, or over bony prominences. Corns (helomata) are more focal, with a hard central nucleus. Both are a direct map of mechanical overload: the skin thickens precisely where gait concentrates pressure or friction. Enucleation and debridement provide immediate relief, but a callus that is only trimmed will return. Correcting the underlying biomechanical pressure distribution with custom orthotics addresses the root cause and breaks the cycle.</p>
         </div>
       </div>
     </div>
@@ -397,18 +574,21 @@
     <div class="content-inner">
       <div class="section-eyebrow">Etiology</div>
       <h2 class="section-title">Causes &amp; Risk Factors</h2>
-      <p class="section-lead">Skin and nail conditions of the foot develop from a combination of mechanical, biological, and structural factors. Understanding which are contributing in each patient guides both treatment and prevention.</p>
+      <p class="section-lead">Skin and nail conditions of the foot develop from a combination of mechanical, biological, and structural factors. Mechanical factors are the most often overlooked, and they are the reason so many of these conditions recur. Identifying which factors are at work in each patient guides both treatment and prevention.</p>
       <div class="causes-grid">
         <div>
           <ul class="causes-list">
+            <li>Abnormal gait mechanics (excessive pronation or supination) creating focal high-pressure zones that drive callus and corn formation</li>
+            <li>Rolling off the inside border of the great toe at push-off, pressing the nail fold into the nail edge and promoting ingrowth</li>
+            <li>Limited motion at the big toe joint or ankle (equinus), shifting load to the forefoot and toes</li>
+            <li>Structural deformities (bunions, hammertoes) creating abnormal pressure points in the shoe</li>
+            <li>Leg-length discrepancy or asymmetrical gait loading one foot more heavily than the other</li>
             <li>Tight, narrow, or ill-fitting footwear compressing toes and concentrating plantar pressure</li>
+            <li>Repetitive microtrauma from athletic activity damaging nails or promoting subungual pathology</li>
             <li>Human papillomavirus (HPV) transmission via contaminated surfaces (pools, locker rooms)</li>
-            <li>Abnormal biomechanics creating focal high-pressure zones that drive callus formation</li>
             <li>Dry skin and reduced sweat gland activity causing heel skin to lose elasticity and fissure</li>
             <li>Improper nail trimming technique (cutting too short or rounding the corners) predisposing to ingrowth</li>
             <li>Fungal colonization of the nail plate, particularly in warm and moist footwear environments</li>
-            <li>Repetitive microtrauma from athletic activity staining nails or promoting subungual pathology</li>
-            <li>Structural deformities (bunions, hammertoes) creating abnormal pressure points in the shoe</li>
           </ul>
         </div>
         <div>
@@ -433,7 +613,7 @@
     <div class="content-inner">
       <div class="section-eyebrow">Our Approach</div>
       <h2 class="section-title">Treatment at EvenKeel</h2>
-      <p class="section-lead">Dr. Santopietro provides in-office evaluation and treatment for the full range of foot skin and nail conditions, with an emphasis on accurate diagnosis before any intervention.</p>
+      <p class="section-lead">Dr. Santopietro treats skin and nail conditions on two levels: relieving the lesion in the office, and correcting the gait and biomechanical forces that caused it. That second step is what turns a recurring problem into a resolved one.</p>
       <div class="steps">
         <div class="step">
           <div class="step-num">1</div>
@@ -445,36 +625,43 @@
         <div class="step">
           <div class="step-num">2</div>
           <div class="step-content">
-            <div class="step-title">Debridement &amp; Lesion Management</div>
-            <p class="step-desc">Calluses, corns, and verrucae are debrided in-office using scalpel technique. Debridement provides immediate symptomatic relief and, for warts, allows topical treatment agents to penetrate to the viral tissue more effectively. In diabetic patients, regular professional debridement is a preventive measure against ulceration.</p>
+            <div class="step-title">Gait &amp; Biomechanical Evaluation</div>
+            <p class="step-desc">The location of a lesion is a clue. Dr. Santopietro assesses how you stand and walk, including foot posture, pronation and supination, joint mobility, and where pressure concentrates through each step, to identify the mechanical driver behind the condition. A callus under one metatarsal head, a recurrently ingrown medial nail border, or a thickened nail on a single toe each point to a specific pattern of loading that can be corrected.</p>
           </div>
         </div>
         <div class="step">
           <div class="step-num">3</div>
           <div class="step-content">
-            <div class="step-title">Ingrown Nail Treatment</div>
-            <p class="step-desc">Early ingrown nails may respond to conservative nail edge elevation and packing. Established ingrown nails with infection or recurrent episodes are treated with partial nail avulsion under local anesthesia. Where permanent correction is indicated, chemical matrixectomy with phenol prevents regrowth of the offending nail border with minimal recovery time.</p>
+            <div class="step-title">Debridement &amp; Lesion Management</div>
+            <p class="step-desc">Calluses, corns, and verrucae are debrided in-office using scalpel technique. Debridement provides immediate symptomatic relief and, for warts, allows topical treatment agents to penetrate to the viral tissue more effectively. In diabetic patients, regular professional debridement is a preventive measure against ulceration.</p>
           </div>
         </div>
         <div class="step">
           <div class="step-num">4</div>
           <div class="step-content">
-            <div class="step-title">Plantar Wart Treatment</div>
-            <p class="step-desc">Treatment strategy is individualized based on wart size, duration, and patient health status. Options include topical salicylic acid preparations, cryotherapy with liquid nitrogen, and other destructive techniques. Immunocompromised patients and those with extensive mosaic warts require more intensive management protocols.</p>
+            <div class="step-title">Ingrown Nail Treatment</div>
+            <p class="step-desc">Early ingrown nails may respond to conservative nail edge elevation and packing. Established ingrown nails with infection or recurrent episodes are treated with partial nail avulsion under local anesthesia. Where permanent correction is indicated, chemical matrixectomy with phenol prevents regrowth of the offending nail border with minimal recovery time. When gait mechanics are pressing the toe into the nail, correcting them helps protect the other nail borders and toes from the same problem.</p>
           </div>
         </div>
         <div class="step">
           <div class="step-num">5</div>
+          <div class="step-content">
+            <div class="step-title">Plantar Wart Treatment</div>
+            <p class="step-desc">Treatment strategy is individualized based on wart size, duration, and patient health status. Options include topical salicylic acid preparations, cryotherapy with liquid nitrogen, and other destructive techniques. Immunocompromised patients and those with extensive mosaic warts require more intensive management protocols. Offloading warts that sit under high-pressure areas reduces pain during treatment.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">6</div>
           <div class="step-content">
             <div class="step-title">Heel Fissure Care</div>
             <p class="step-desc">Thick rim callus is debrided to remove the mechanical stress that drives fissure formation. Urea-based emollients are recommended for ongoing moisture management. Heel cups or orthotic devices reduce the lateral splaying of the heel fat pad under load, addressing the biomechanical contributor to fissure recurrence.</p>
           </div>
         </div>
         <div class="step">
-          <div class="step-num">6</div>
+          <div class="step-num">7</div>
           <div class="step-content">
-            <div class="step-title">Biomechanical Correction for Recurrent Lesions</div>
-            <p class="step-desc">Calluses, corns, and pressure lesions that recur despite repeated debridement are biomechanically driven. Custom orthotics redistribute plantar pressure, reducing the focal load at the sites of recurrent lesion formation. For many patients, an orthotic prescription is what finally breaks the cycle of repeated treatment for the same lesions.</p>
+            <div class="step-title">Stretching &amp; Custom Orthotic Therapy: The Core of Our Care</div>
+            <p class="step-desc">This is where lasting resolution happens, and it's what EvenKeel is known for. Calluses, corns, ingrown nails, and fissures that keep returning despite repeated treatment are caused by foot mechanics, and they will keep returning until the mechanics change. Dr. Santopietro will typically prescribe a stretching program for the calf, Achilles, and big-toe joint, plus custom foot orthotics. The orthotics are built from a photo analysis of your feet and a gait video, and they control abnormal motion and move pressure away from the spots where lesions form. Footwear guidance completes the plan. For most patients, this is what finally ends the cycle of coming back for the same problem.</p>
           </div>
         </div>
       </div>
@@ -505,11 +692,71 @@
       </div>
     </div>
   </section>
+  <!-- FAQ -->
+  <section class="faq-section" id="faq">
+    <div class="content-inner">
+      <div class="section-eyebrow">Patient Questions</div>
+      <h2 class="section-title">Skin & Nail Conditions: Common Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Do you offer routine nail trimming?</summary>
+          <div class="faq-answer">EvenKeel is not a routine nail-trimming or palliative care practice. We treat the skin or nail problem you came in with, and we recommend a plan to correct the gait and mechanics that cause it. If you only want routine trimming with no further evaluation, a general podiatry practice may suit you better.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Why does my callus keep coming back?</summary>
+          <div class="faq-answer">Because a callus is a map of where your foot is overloaded. Trimming it gives relief, but the skin will thicken again until the pressure changes. Correcting how the foot bears weight, usually with stretching and custom orthotics, is what breaks the cycle.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Should I cut out an ingrown toenail myself?</summary>
+          <div class="faq-answer">Please don't. Home "surgery" with nail scissors is one of the most reliable ways to turn a manageable nail problem into an infection that needs antibiotics. Office treatment takes minutes, and a partial nail avulsion with matrixectomy can permanently fix recurring ingrown nails.</div>
+        </details>
+        <details class="faq-item">
+          <summary>How are plantar warts treated?</summary>
+          <div class="faq-answer">Treatment depends on the wart's size, duration, and your health. Options include topical salicylic acid, cryotherapy, and other destructive techniques after in-office debridement. Offloading warts that sit under high-pressure spots makes them less painful during treatment.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXT STEPS -->
+  <section class="next-steps">
+    <div class="content-inner">
+      <div class="section-eyebrow">Next Steps</div>
+      <h2 class="section-title">Treat the Cause, Not Just the Symptom</h2>
+      <div class="next-grid">
+        <a class="next-card featured" href="../custom-orthotics.html">
+          <span class="next-card-tag">EvenKeel Custom Orthotics</span>
+          <span class="next-card-title">How Custom Orthotics Fit Into Your Care</span>
+          <p>Calluses, corns, and ingrown nails form where gait concentrates pressure. Orthotics move that pressure, so the problem stops coming back.</p>
+          <span class="next-card-link">Learn about our patented orthotic system →</span>
+        </a>
+        <a class="next-card" href="../dr-santopietro.html">
+          <span class="next-card-tag">Your Podiatrist</span>
+          <span class="next-card-title">Dr. Frank J. Santopietro, D.P.M.</span>
+          <p>In practice in Brookline since 1974 and team podiatrist for the New England Patriots for 25 years.</p>
+          <span class="next-card-link">Read his background →</span>
+        </a>
+        <a class="next-card" href="../location.html">
+          <span class="next-card-tag">Visit Us</span>
+          <span class="next-card-title">1180 Beacon St, Brookline</span>
+          <p>Steps from the Kent Street stop on the Green Line C branch, with metered parking on Beacon Street.</p>
+          <span class="next-card-link">Directions, parking &amp; T →</span>
+        </a>
+      </div>
+      <div class="related-row">
+        <span>Related conditions:</span>
+        <a class="related-chip" href="../conditions/diabetic-foot-care.html">Diabetic Foot Care</a>
+        <a class="related-chip" href="../conditions/bunions-hammertoes.html">Bunions &amp; Hammertoes</a>
+        <a class="related-chip" href="../conditions/flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a>
+      </div>
+    </div>
+  </section>
+
 
   <!-- CTA BAND -->
   <section class="cta-band">
-    <h2>Don't Let Nail and Skin Problems Linger</h2>
-    <p>Most foot skin and nail conditions are straightforward to treat when addressed promptly and correctly. Dr. Santopietro has provided this care for Greater Boston patients for over 50 years.</p>
+    <h2>Stop Treating the Same Problem Twice</h2>
+    <p>We'll relieve the nail or skin problem you came in with. Then we'll correct the mechanics behind it with conservative care, stretching, and custom orthotic therapy, so it stays resolved. Dr. Santopietro has provided this care for Greater Boston patients for over 50 years.</p>
     <div class="cta-buttons">
       <a href="../appointments.html" class="btn-primary">Book an Appointment</a>
       <a href="tel:6177340003" class="btn-secondary">Call 617.734.0003</a>
@@ -522,42 +769,47 @@
       <div>
         <div class="footer-brand-name">evenkeel<span class="suffix">Podiatry</span></div>
         <p class="footer-desc">Boston podiatrist Dr. Frank J. Santopietro, D.P.M. — custom orthotics and sports medicine serving Greater Boston since 1974.</p>
+        <p class="footer-desc" style="margin-top:1rem;"><a href="../location.html">1180 Beacon St, Suite 4D<br>Brookline, MA 02446</a><br><a href="tel:6177340003">617.734.0003</a> · Fax 617.734.0683</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="../custom-orthotics.html">Custom Orthotics</a></li>
+          <li><a href="../services.html">All Services</a></li>
+          <li><a href="../conditions/sports-injuries-achilles.html">Sports Medicine</a></li>
+          <li><a href="../conditions/diabetic-foot-care.html">Diabetic Foot Care</a></li>
+          <li><a href="../conditions/pediatric-foot-conditions.html">Pediatric Podiatry</a></li>
+          <li><a href="../footwear.html">Footwear Guide</a></li>
+          <li><a href="../biomechanics-course.html">For Practitioners</a></li>
+        </ul>
       </div>
       <div>
         <div class="footer-col-title">Conditions</div>
         <ul class="footer-links">
-          <li><a href="heel-pain.html">Heel Pain</a></li>
-          <li><a href="sports-injuries-achilles.html">Sports Injuries</a></li>
-          <li><a href="bunions-hammertoes.html">Bunions &amp; Hammertoes</a></li>
-          <li><a href="diabetic-foot-care.html">Diabetic Foot Care</a></li>
-          <li><a href="flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a></li>
-          <li><a href="pediatric-foot-conditions.html">Pediatric Conditions</a></li>
-          <li><a href="skin-nail-conditions.html">Skin &amp; Nail Conditions</a></li>
+          <li><a href="../conditions/heel-pain.html">Heel Pain &amp; Plantar Fasciitis</a></li>
+          <li><a href="../conditions/sports-injuries-achilles.html">Sports Injuries &amp; Achilles</a></li>
+          <li><a href="../conditions/bunions-hammertoes.html">Bunions &amp; Hammertoes</a></li>
+          <li><a href="../conditions/flat-feet-arch-pain.html">Flat Feet &amp; Arch Pain</a></li>
+          <li><a href="../conditions/diabetic-foot-care.html">Diabetic Foot Care</a></li>
+          <li><a href="../conditions/pediatric-foot-conditions.html">Pediatric Foot Conditions</a></li>
+          <li><a href="../conditions/skin-nail-conditions.html">Skin &amp; Nail Conditions</a></li>
         </ul>
       </div>
       <div>
         <div class="footer-col-title">Practice</div>
         <ul class="footer-links">
-          <li><a href="../index.html#doctor">About Dr. Santopietro</a></li>
-          <li><a href="../index.html#orthotics">Custom Orthotics</a></li>
-          <li><a href="../index.html#testimonials">Patient Testimonials</a></li>
-          <li><a href="https://www.yourhealthfile.com/portal/login.jsp" target="_blank" rel="noopener">Patient Portal</a></li>
-        </ul>
-      </div>
-      <div>
-        <div class="footer-col-title">Contact</div>
-        <ul class="footer-links">
-          <li><a href="tel:6177340003">617.734.0003</a></li>
-          <li>Fax: 617.734.0683</li>
+          <li><a href="../dr-santopietro.html">About Dr. Santopietro</a></li>
+          <li><a href="../location.html">Location &amp; Directions</a></li>
+          <li><a href="../index.html#testimonials">Patient Reviews</a></li>
           <li><a href="../appointments.html">Request Appointment</a></li>
-          <li><a href="https://maps.google.com/?q=1180+Beacon+St+Brookline+MA" target="_blank">Get Directions</a></li>
+          <li><a href="https://www.yourhealthfile.com/portal/login.jsp" target="_blank" rel="noopener">Patient Portal</a></li>
           <li><a href="../careers.html">Join Our Team</a></li>
         </ul>
       </div>
     </div>
     <div style="max-width:1200px; margin:0 auto;">
       <div class="footer-bottom">
-        <span>© 2025 EvenKeel Podiatry. All rights reserved.</span>
+        <span>© 2026 EvenKeel Podiatry. All rights reserved.</span>
         <span>1180 Beacon St, Suite 4D · Brookline, MA 02446</span>
       </div>
     </div>

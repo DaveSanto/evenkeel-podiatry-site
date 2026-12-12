@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /frontDeskAssistant.html
+Disallow: /interview.html
+
+Sitemap: https://evenkeelpodiatry.com/sitemap.xml
